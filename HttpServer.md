@@ -1,3 +1,5 @@
+# The HTTP Server
+
 The first step to perform when you want to install Jappix on your server is to install a web server HTTPd like Apache, lighttpd or nginx:
 * Apache, while being easier to configure and having some more features is unsuggested in memory constrained environments.
 * Lighttpd, is a light alternative. Which does perform better on less powerful systems as it isn't intensively resource demanding, but is slightly more difficult to configure and is lacking (being lightweight) some of the features Apache has out of the box.
