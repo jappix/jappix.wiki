@@ -28,18 +28,18 @@ Then, to integrate it, you've got two choices (paste the given HTML code on your
 
 * A direct URL:
 ```html
-<a href="https://www.jappix.com/?r=jappix@conference.codingteam.net" target="_new">Join our groupchat</a>
+<a href="https://jappix.com/?r=jappix@conference.codingteam.net" target="_new">Join our groupchat</a>
 ```
 
 * A form:
 ```html
-<form action="https://www.jappix.com/" method="get">
+<form action="https://jappix.com/" method="get">
         <input type="hidden" name="r" value="jappix@conference.codingteam.net" />
         <input type="text" name="n" />
         <input type="submit" value="Go" />
 </form>
 ```
 
-You can use it to join a IRC chan, thanks to the XMPP IRC gateways. You can use our official service's gateway, with this room string: _chan%irc.server.com@irc.jappix.com_. As an example with the Toile-Libre IRC chan, it will give you: _https://www.jappix.com/?r=toile-libre%irc.toile-libre.org@irc.jappix.com_
+You can use it to join a IRC chan, thanks to the XMPP IRC gateways. You can use our official service's gateway, with this room string: _chan%irc.server.com@irc.jappix.com_. As an example with the Toile-Libre IRC chan, it will give you: _https://jappix.com/?r=toile-libre%irc.toile-libre.org@irc.jappix.com_
 
 Please note that, even though the anonymous mode is enabled, Jappix will be able to work with the "private" mode too.
