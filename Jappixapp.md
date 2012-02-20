@@ -4,7 +4,7 @@ Now, let's install Jappix on your server. Then, you will learn how to configure 
 
 ## Get the package
 
-The Jappix application installation is really simple: download the latest release on the [project website](http://jappix.org) and extract the tarball/zip archive.
+The Jappix application installation is really simple: download the latest release on the [project website](http://jappix.org/) and extract the tarball/zip archive.
 
 Then, put the extracted files in your web directory. You can send it to your server with a FTP client, or with SSH.
 
