@@ -10,7 +10,7 @@ Open _/etc/ejabberd/ejabberd.cfg_ and paste this line into your virtual host def
 ```erlang
 {host_config, "example.org", [{auth_method, [internal, anonymous]}]}.
 ```
-If you use a ldap authentication :
+If you use a LDAP authentication :
 ```erlang
 {host_config, "example.org", [{auth_method, [ldap, anonymous]}]}.
 ```
