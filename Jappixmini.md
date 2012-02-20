@@ -4,7 +4,7 @@ To provide your users a mini-chat, similar to the one Facebook is using, we made
 
 ## Installation
 
-**Notice: an installation assistant is available on the [Jappix Mini website](https://mini.jappix.com).**
+**Notice: an installation assistant is available on the [Jappix Mini website](https://mini.jappix.com/).**
 
 To use it on your website, simply put this code on all your page _head_ elements:
 ```html
