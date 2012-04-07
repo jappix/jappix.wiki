@@ -7,6 +7,7 @@ To provide your users a mini-chat, similar to the one Facebook is using, we made
 **Notice: an installation assistant is available on the [Jappix Mini website](https://mini.jappix.com/).**
 
 To use it on your website, simply put this code on all your page _head_ elements:
+
 ```html
 <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.4/jquery.min.js"></script>
 <script type="text/javascript" src="http://{YOUR_JAPPIX}/php/get.php?l=en&amp;t=js&amp;g=mini.xml"></script>
