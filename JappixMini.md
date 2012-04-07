@@ -63,10 +63,12 @@ To automatically join groupchats when logged in, add them in the MINI_GROUPCHATS
 ```javascript
 MINI_GROUPCHATS = ["jappix@conference.codingteam.net", "movim@muc.jappix.com"];
 ```
+
 If you want to specify a password for a room to join, use the MINI_PASSWORDS array, with the elements sorted in the same order as they are in the groupchats array:
 ```javascript
 MINI_PASSWORDS = ["password_1", "password_2"];
 ```
+
 Please note that you can safely remove all these stuffs, it will not hurt Jappix Mini!
 
 ### Chats to open
