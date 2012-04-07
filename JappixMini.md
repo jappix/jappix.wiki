@@ -51,31 +51,23 @@ Note that the default BOSH server you put in the hosts configuration will be use
 
 ### Account connection
 Then, simply fill the launchMini() function with the correct parameters. You can use PHP to fill this in your HTML page, depending on the website user who is logged in. Please note that if you use anonymous login, only put the domain, like this:
-```javascript
-launchMini(false, true, "anonymous.jappix.com");
-```
+```launchMini(false, true, "anonymous.jappix.com");```
 
 ### User nickname
 To specify an user nickname (which can be generated with PHP from a database), you can use the _MINI_NICKNAME_ global. Please note that you can safely remove it and the account nick will be used.
 
 ### Groupchats to join
 To automatically join groupchats when logged in, add them in the MINI_GROUPCHATS array, like this:
-```javascript
-MINI_GROUPCHATS = ["jappix@conference.codingteam.net", "movim@muc.jappix.com"];
-```
+```MINI_GROUPCHATS = ["jappix@conference.codingteam.net", "movim@muc.jappix.com"];```
 
 If you want to specify a password for a room to join, use the MINI_PASSWORDS array, with the elements sorted in the same order as they are in the groupchats array:
-```javascript
-MINI_PASSWORDS = ["password_1", "password_2"];
-```
+```MINI_PASSWORDS = ["password_1", "password_2"];```
 
 Please note that you can safely remove all these stuffs, it will not hurt Jappix Mini!
 
 ### Chats to open
 As for groupchats, you can make Jappix Mini open chats with some users once connected. Add them in the MINI_CHATS array, like this:
-```javascript
-MINI_CHATS = ["vanaryon@jappix.com", "julien@jappix.com"];
-```
+```MINI_CHATS = ["vanaryon@jappix.com", "julien@jappix.com"];```
 
 ### Extra-features
 
