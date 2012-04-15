@@ -41,6 +41,7 @@ For further informations, you can read the official ejabberd's [mod_http_bind do
 ### Prosody (local)
 
 In the Prosody configuration file, add the following code to your modules list:
+
 ```lua
 modules_enabled = {
   "bosh"; -- Enable mod_bosh
@@ -48,6 +49,7 @@ modules_enabled = {
 ```
 
 To allow cross-domain access (also known as CORS), add the following piece of code to your configuration file:
+
 ```lua
 cross_domain_bosh = true
 ```
