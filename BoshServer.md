@@ -17,6 +17,7 @@ There are two BOSH servers types, that we call _local_ and _open_. Please consid
 ### ejabberd (local)
 
 The ejabberd's BOSH module can be enabled by adding a request handler on a socket listener:
+
 ```erlang
 {5280, ejabberd_http, [
   {request_handlers,
@@ -25,17 +26,21 @@ The ejabberd's BOSH module can be enabled by adding a request handler on a socke
     ]}
 ]}
 ```
+
 Then, enable the _mod_http_bind_ in the _modules_ configuration section:
-```erlang
+```
 {mod_http_bind, []}
 ```
+
 You can change the maximum inactivity value:
+
 ```erlang
 {[
   {mod_http_bind,[
                    {max_inactivity, 60}   % default value = 30s
                  ]},
 ```
+
 For further informations, you can read the official ejabberd's [mod_http_bind documentation page](http://www.ejabberd.im/ejabberd_http_bind).
 
 ### Prosody (local)
@@ -103,7 +108,7 @@ internet.TCPServer(5280, site).setServiceParent(application)
 ```
 
 And run:
-``` bash
+```
 twistd -y punjab.tac
 ```
 
@@ -122,6 +127,7 @@ If you want to use Jappix through firewalls (in companies for instance), you wil
 ### Apache proxy
 
 Configure your Apache host with something like this:
+
 ```bash
 a2enmod proxy_http
 a2enmod headers
@@ -139,6 +145,7 @@ Don't forget this last line, it can be source of many problems. For more securti
 ### Lighttpd proxy
 
 Enable the _mod_rewrite_ and _mod_proxy_ for your Lighttpd server, and add this in your configuration:
+
 ```
 $HTTP["host"] == "example.com" {
         url.rewrite-once = ( "^/bind" => "/http-bind" )
@@ -149,6 +156,7 @@ $HTTP["host"] == "example.com" {
 ### Nginx proxy
 
 Add this in your configuration:
+
 ```
 location /http-bind/ {
         proxy_pass http://127.0.0.1:5280/http-bind/;
