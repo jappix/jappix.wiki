@@ -22,12 +22,14 @@ If you need help with the configuration, please follow this (French, sorry) help
 ### Registration module
 
 Due to lots of users complaining that they could not register new users on ejabberd through Jappix, here is the configuration you need to have to make it work:
+
 ```erlang
 {access, register, [{allow, all}]}.
 {registration_timeout, infinity}.
 ```
 
 You must also enable the _mod_register_ with the proper rights:
+
 ```erlang
 {mod_register, [
   {access, register}
