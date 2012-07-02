@@ -23,6 +23,8 @@ Write here the service description of your Jappix setup. e.g.: _A free chat to d
 ### Owner name
 Write here the Jappix service owner name, which will be displayed in Jappix Desktop information box. Leave this blank if you don't want to display any owner information.
 
+**Notice: in order to display the owner name, you also need the owner website to be defined.**
+
 ### Owner website
 Write here the Jappix service owner website, associated to the owner name. Leave this blank if you don't want to display any owner information.
 
