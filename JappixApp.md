@@ -20,6 +20,19 @@ Write here the service name of your Jappix setup. e.g.: _Free chat_
 ### Service description
 Write here the service description of your Jappix setup. e.g.: _A free chat to discuss with your friends!_
 
+### Owner name
+Write here the Jappix service's owner name, which will be displayed in Jappix Desktop's information box. Leave this blank if you don't want to display any owner information.
+
+### Owner website
+Write here the Jappix service's owner website, associated to the owner name. Leave this blank if you don't want to display any owner information.
+
+**Notice: in order to display the owner website, you also need the owner name to be defined.**
+
+### Legal disclaimer
+Paste here your Jappix service's legal disclaimer page URL. It is recommended to have one for legal responsibilities reasons in some countries. It is also a must-have for big Jappix services.
+
+**Notice: as an example, you can read the legal disclaimer of Jappix.com at: https://legal.jappix.com/.**
+
 ### Resource
 The default connection resource for the users who login through your Jappix node. Can be changed by the user using the connection form. This applies to Jappix Desktop, Jappix Mobile and Jappix Mini. e.g.: _user@server.tld/Resource (stamp)_.
 
