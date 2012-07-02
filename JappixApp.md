@@ -21,7 +21,7 @@ Write here the service name of your Jappix setup. e.g.: _Free chat_
 Write here the service description of your Jappix setup. e.g.: _A free chat to discuss with your friends!_
 
 ### Owner name
-Write here the Jappix service owner name, which will be displayed in Jappix Desktop's information box. Leave this blank if you don't want to display any owner information.
+Write here the Jappix service owner name, which will be displayed in Jappix Desktop information box. Leave this blank if you don't want to display any owner information.
 
 ### Owner website
 Write here the Jappix service owner website, associated to the owner name. Leave this blank if you don't want to display any owner information.
