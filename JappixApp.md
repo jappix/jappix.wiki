@@ -62,6 +62,9 @@ Choose whether to compress files or not, using GZip. This also applies to JS and
 
 **Warning: it is known that powerless servers or overloaded servers cannot generate Jappix cache, due to our fabulous JS optimization script (PHP timeouts after 30 seconds). Remember that after the cache is generated, a static file is served really fastly. To fix it, disable the compression. You can also disable it manually by passing the _compression_ tag value from _on_ to _off_ in the main.xml file, located in _./store/conf/_.**
 
+### Statistics
+Choose whether to enable usage stats or not. Disabling it will make Jappix app load a little bit faster and reduce the number of server's hard disk drive access. These stats, when enabled, are available in Jappix Manager.
+
 ## Hosts configuration
 
 ### Main host
