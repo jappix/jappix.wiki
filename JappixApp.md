@@ -32,6 +32,9 @@ Choose whether to allow anonymous mode or not, using the defined anonymous XMPP 
 ### Registration allowed
 Choose whether to allow the registration of new accounts through your Jappix node or not. If disabled, the registration forms will be locked on Jappix Desktop and Jappix Mini.
 
+### HTTP authentication
+Enable this option if your Jappix is protected with HTTP authentication credentials, including an username and a password.
+
 ### Use a proxy
 Choose whether to use a built-in PHP BOSH proxy or not. Remember **it does not** replace a BOSH server. It was only made to allow the usage of cross-domain features of Jappix Mini using obsolete browsers. It is also a good way to use Jappix on standards ports (80 and 443), and to use a secured connection (HTTPS).
 
