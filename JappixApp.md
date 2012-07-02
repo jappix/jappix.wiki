@@ -31,7 +31,7 @@ Write here the Jappix service owner website, associated to the owner name. Leave
 **Notice: in order to display the owner website, you also need the owner name to be defined.**
 
 ### Legal disclaimer
-Paste here your Jappix service's legal disclaimer page URL. It is recommended to have one for legal responsibilities reasons in some countries. It is also a must-have for big Jappix services.
+Paste here your Jappix service legal disclaimer page URL. It is recommended to have one for legal responsibility and law reasons in some countries. It is also a must-have for big Jappix services.
 
 **Notice: as an example, you can read the legal disclaimer of Jappix.com at: https://legal.jappix.com/.**
 
