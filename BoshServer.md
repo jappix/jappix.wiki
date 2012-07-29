@@ -81,7 +81,9 @@ With lots of users connecting and disconnecting, node-xmpp-bosh may consume more
 
 **Note: those who are using a Debian or a Debian-based system (Ubuntu) may be interested in [the how-to we wrote for them](https://github.com/dhruvbird/node-xmpp-bosh/blob/master/DEBIAN_HOW_TO.md), which makes the installation even simpler!**
 
-**Warning: if _node-xmpp-bosh_ crashes when calling the StartTLS functions, you may consider using an older _nodejs_ (version 0.4.7 is recommended) in replacement of the latest version you got (in which the TLS API was changed). See [this bug report](https://github.com/astro/node-xmpp/issues/21) for more informations.**
+<s>**Warning: if _node-xmpp-bosh_ crashes when calling the StartTLS functions, you may consider using an older _nodejs_ (version 0.4.7 is recommended) in replacement of the latest version you got (in which the TLS API was changed). See [this bug report](https://github.com/astro/node-xmpp/issues/21) for more information.**</s>
+
+The latest version of node-xmpp-bosh handles TLS for all versions of node.js >= 0.4.2 correctly, but it is recommended that you use the latest stable version.
 
 ### Punjab (open)
 
