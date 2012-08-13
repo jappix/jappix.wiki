@@ -13,15 +13,15 @@ It contains also another optional parameter:
 
 Here are two URL examples:
 
-`https://jappix.com/?u=user1@server.tld&q=my_amazing_password`
+> https://jappix.com/?u=user1@server.tld&q=my_amazing_password
 
-`https://jappix.com/?u=user2@server.tld&q=my_wonderful_password&h=1`
+> https://jappix.com/?u=user2@server.tld&q=my_wonderful_password&h=1
 
 The first example will login user1@server.tld to Jappix, saving his credentials for later access (with no parameter in the URL), but will not hide his credentials in the URL. This is not really secure.
 
 The second example will login user2@server.tld to Jappix, also saving his credentials for later access, but is much more secure. Once Jappix will get these credentials saved in the local database, it will redirect the user to a clean URL without any of these parameters. The user will then get a clean URL like:
 
-`https://jappix.com/`
+> https://jappix.com/
 
 
 ## Form HTML code
