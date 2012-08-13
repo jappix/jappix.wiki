@@ -11,6 +11,7 @@ Welcome to the Jappix documentation!
 * [[Instant messaging tricks|JappixTricks]]
 * [[Change your Jappix background|JappixTheme]]
 * [[Anonymous groupchat client|JappixAnonymous]]
+* [[Login with an external form|ExternalLogin]]
 
 ## Administration
 * [[File get API|GetApi]]
