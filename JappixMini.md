@@ -69,6 +69,21 @@ Please note that you can safely remove all these stuffs, it will not hurt Jappix
 As for groupchats, you can make Jappix Mini open chats with some users once connected. Add them in the MINI_CHATS array, like this:
 ```MINI_CHATS = ["vanaryon@jappix.com", "julien@jappix.com"];```
 
+### Chats to suggest
+To suggest the user a list of chats, add them in the MINI_SUGGEST_CHATS array, like this:
+```MINI_SUGGEST_CHATS = ["vanaryon@jappix.com", "julien@jappix.com"];```
+
+They will then appear in a list in the Jappix Mini roster, when clicking on the chat join button.
+
+### Groupchats to suggest
+To suggest the user a list of groupchats, add them in the MINI_SUGGEST_GROUPCHATS array, like this:
+```MINI_SUGGEST_GROUPCHATS = ["jappix@conference.codingteam.net", "movim@muc.jappix.com"];```
+
+They will then appear in a list in the Jappix Mini roster, when clicking on the chat join button.
+
+If you want to specify a password for a room to join, use the MINI_SUGGEST_PASSWORDS array, with the elements sorted in the same order as they are in the groupchat suggest array:
+```MINI_SUGGEST_PASSWORDS = ["password_1", "password_2"];```
+
 ### Extra-features
 
 You can call the _disconnectMini()_ function anytime and anywhere to reset Jappix Mini to its initial look and disconnect the user (if logged in).
