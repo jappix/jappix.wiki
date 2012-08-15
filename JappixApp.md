@@ -63,6 +63,9 @@ Choose whether to show a link to the manager or not. It is recommended you disab
 ### Groupchats to join
 Enter the groupchats to be joined when the Jappix Desktop user comes online, separate each one with a comma. e.g.: _postpro@muc.jappix.com_, _mini@muc.jappix.com_
 
+### Manager link
+Choose whether to suggest groupchats to be joined before the UI shows up or not. The user will be required to select at least one groupchat to continue. Requires a list of groupchats to be defined (see the previous option).
+
 ### Encryption
 Choose whether your server provide HTTPS support or not (will hide the secured version link if not).
 
