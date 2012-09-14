@@ -2,7 +2,9 @@
 
 Some great guys in the community contributed to Jappix (indirectly), by creating Jappix plugins for an use in an external software.
 
-We listed the plugins that might interest you (this list is only a list of the plugins we know, there may be more of them we did not list here):
+We listed the plugins that might interest you (this list is only a list of the plugins we know, there may be more of them we did not list here).
+
+_If you want to get your own plugin listed here, please edit this page directly if you have the rights or open a new issue asking us about that._
 
 ## Jappix Desktop
 
