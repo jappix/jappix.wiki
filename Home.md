@@ -25,6 +25,7 @@ Welcome to the Jappix documentation!
 * [[For the debuggers|DebugJappix]]
 
 ## Other information
+* [[Jappix Plugins|PluginsJappix]]
 * [Public Jappix nodes](http://jappix.net)
 * [Our version releasing calendar](http://developer.jappix.org/calendar)
 
