@@ -16,10 +16,12 @@ apt-get install php5-gd php5-curl
 
 **Notice: PHP version should be greater than 5.3.5, since some users of lower versions reported us issues due to non-existent functions that Jappix uses!**
 
-PHP on Gentoo requires +gd and +hash, use the command below to remerge php accordingly (or add the keywords to your /etc/portage/keywords.use before recompiling)
+PHP on Gentoo needs to be built with the USE flags *gd* and *hash* enabled.
+If they're not enabled yet, it is recommended to enable them on a per package basis by adding them to ```/etc/portage/package.use``` using the following command, then rebuild dev-lang/php:
 
 ```bash
-USE="gd hash" emerge php
+echo "dev-lang/php gd hash" >> /etc/portage/package.use
+emerge -avuDN dev-lang/php
 ```
 
 ## You're done!
