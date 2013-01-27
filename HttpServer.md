@@ -14,7 +14,14 @@ You can install the needed modules with the command below (debian based systems)
 apt-get install php5-gd php5-curl
 ```
 
-**Notice: PHP version should be greater than 5.3.5, since some users of lower versions reported us issues due to non-existent functions that Jappix uses!**
+**Notice: PHP version should be greater than 5.3.5, since some users of lower versions reported us issues due to non-existent functions (that Jappix uses).**
+
+If you get a 500 error while accessing Jappix, try to install this (CentOS users need this):
+
+```bash
+yum install php-mbstring
+service httpd restart
+```
 
 PHP on Gentoo needs to be built with the USE flags *gd* and *hash* enabled.
 If they're not enabled yet, it is recommended to enable them on a per package basis by adding them to ```/etc/portage/package.use``` using the following command, then rebuild dev-lang/php:
