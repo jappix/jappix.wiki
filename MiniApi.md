@@ -47,9 +47,33 @@ Here is a list of the available globals, with a small explanation of each:
 
 ### Context
 
-...
+Jappix Mini current context can be accessed from your code.
+
+This means you can know what is the XID of the current logged in user and what is the connection state.
+
+#### Know if there is an active connection
+
+You can know if there is an active Jappix Mini session by calling **isConnected()** (returns: true or false).
+
+#### Retrieve the connected user information
+
+If you detected an active connection (see above), you can then retrieve the connected user information:
+
+* **Full XID**: getXID() - Returns the user XID if not anonymous (example: 'valerian@jappix.com')
+* **Username**: getUsername() - Returns the username if not anonymous (example: 'valerian')
+* **Domain**: getDomain() - Returns the domain (example: 'jappix.com')
+* **Password**: getPassword() - Returns the password if not anonymous (example: '123MySuperPassword')
+* **Ressource**: getResource() - Returns the resource (example: 'Jappix Mini (29238281)')
+
+You can also filter the XID address:
+
+* **Bare XID**: bareXID(getXID()) - Returns the normalized XID without the resource part
+* **Full XID**: fullXID(getXID() + '/' + getResource()) - Returns the normalized XID with the resource part
+
 
 ## Manage the connection
+
+The Jappix Mini connection can be managed from anywhere. Please see functions above to check the connection state (user online?) before using the functions described below in your code.
 
 ### Connect the user
 
