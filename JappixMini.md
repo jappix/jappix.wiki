@@ -1,6 +1,6 @@
 # The Jappix Mini mini-chat
 
-To provide your users a mini-chat, similar to the one Facebook is using, we made Jappix Mini.
+To provide your users a mini-chat, similar to the one Facebook designed, we built Jappix Mini.
 
 ## Installation
 
@@ -106,3 +106,9 @@ You can easily hide any Jappix Mini element using the mouse:
 
 1. When the buddy list is opened, **click** away to hide it
 2. When a chat is opened, **double-click** away to hide it
+
+## Full API specifications
+
+For hardcore coders, this doc may seem a little "light". Wow!
+
+Anyway, the [full Jappix Mini API specification doc](MiniApi) is available there.
