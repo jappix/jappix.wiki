@@ -76,7 +76,7 @@ The Jappix Mini connection can be managed from anywhere. Please see functions ab
 
 The user can be connected following this process:
 
-* **Launch Jappix Mini**: _launchMini_(bool **_autoconnect_**, bool **_show_pane_**, string **_domain_**, string **_user_**, string **_password_**) - example: launchMini(false, true, "jappix.com", "valerian", "123MySuperPassword")
+* **Launch Jappix Mini**: _launchMini_(bool **_autoconnect_**, bool **_show_pane_**, string **_domain_**, string **_user_**, string **_password_**) - _example: launchMini(false, true, "jappix.com", "valerian", "123MySuperPassword")_
 
 ### Disconnect the user
 
@@ -84,15 +84,44 @@ The user can be disconnected following this process:
 
 * **Disconnect Jappix Mini**: _disconnectMini_()
 
-## Manage the buddy list
-
-### Add a new friend
-
-...
-
-
 ## Manage the chats
 
-### Open a new chat
+### Open a new chat/groupchat
 
-...
+You can initiate a new chat calling:
+
+* **New chat**: _chatMini_(string type, string xid, string nick, string hash, string pwd, bool show_pane) - _example: chatMini('groupchat', 'movim@conference.movim.eu', 'Valerian', hex_md5('movim@conference.movim.eu'))_
+
+## Manage the UI
+
+Jappix Mini UI (User Interface) can be manipulated from anywhere. Please, avoid to make direct DOM change from your code without using Jappix Mini functions. This could lead to unexpected Jappix Mini - _but this could also work_.
+
+### Manage roster UI
+
+You can open and close the roster UI using the following functions:
+
+* **Open the roster UI**: showRosterMini()
+* **Close the roster UI**: hideRosterMini()
+
+### Resolve UI bugs
+
+If the UI seems to be visually buggy or frozen, try to refresh it.
+
+Those functions should never be called since they are automatically triggered when needed. We just documented them in case you **really** need them for a particular purpose:
+
+* **Update the roster height**: adaptRosterMini() - Useful if the roster size seems to small or too big
+* **Update the chat overflow stack**: updateOverflowMini() - Useful when opened chat list seems to be too wide for the screen
+
+### Common UI
+
+* **Update notification counter**: notifyCountersMini() - Reprocess the total number of pending notifications (incoming messages for instance)
+
+### Roster UI
+
+* **Update roster buddies counter**: updateRosterMini() - Reprocess the total number of connected buddies in your roster
+* **Close the prompt popup**: closePromptMini() - The prompt popup is the little popup you can see when you need to enter your nickname or a password
+
+### Chat UI
+
+* **Scroll in a chat**: messageScrollMini(string **_hash_**, int **_position_**) - Useful to scroll to a position in the opened chat (chat must be visible)
+* **Clear chat notifications**: clearNotificationsMini(string **_hash_**) - Clear all the notifications for a given chat hash (MD5 of the XID)
