@@ -89,7 +89,7 @@ The latest version of node-xmpp-bosh handles TLS for all versions of node.js >= 
 
 **Notice: you need to get the last Punjab GIT version for this (upper than 0.14), because of a XML parsing bug (xml:lang used by Jappix), which will abort your session when connected.**
 
-Go to [Punjab website](https://github.com/twonds/punjab) and download last version. Follow instructions in INSTALL.txt, it may include the installation of some python-twisted dependencies. Then create a TAC file, e.g. punjab.tac:
+Go to [Punjab repository](https://github.com/twonds/punjab) and grab latest version. Follow instructions in INSTALL.txt, it may include the installation of some python-twisted dependencies. Then create a TAC file, e.g. punjab.tac:
 
 ```python
 # punjab tac file
