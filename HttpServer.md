@@ -33,16 +33,16 @@ emerge -avuDN dev-lang/php
 
 ## You're done!
 
-That's it, now you can restart your Apache server with this command:
+That's it, now you can restart your **Apache** server with this command:
 ```bash
 /etc/init.d/apache2 restart
 ```
-Or your lighttpd server:
+Or your **lighttpd** server:
 ```bash
 /etc/init.d/lighttpd restart
 ```
 
-Or your nginx server:
+Or your **nginx** server:
 ```bash
 /etc/init.d/nginx restart
 ```
