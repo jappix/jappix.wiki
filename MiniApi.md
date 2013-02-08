@@ -74,8 +74,15 @@ The Jappix Mini connection can be managed from anywhere. Please see functions ab
 
 ### Connect the user
 
-...
+The user can be connected following this process:
 
+* **Launch Jappix Mini**: _launchMini_(bool **_autoconnect_**, bool **_show_pane_**, string **_domain_**, string **_user_**, string **_password_**) - example: launchMini(false, true, "jappix.com", "valerian", "123MySuperPassword")
+
+### Disconnect the user
+
+The user can be disconnected following this process:
+
+* **Disconnect Jappix Mini**: _disconnectMini_()
 
 ## Manage the buddy list
 
