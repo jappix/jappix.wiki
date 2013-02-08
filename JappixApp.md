@@ -50,13 +50,6 @@ Choose whether to allow the registration of new accounts through your Jappix nod
 ### HTTP authentication
 Enable this option if your Jappix is protected with HTTP authentication credentials, including an username and a password.
 
-### Use a proxy
-Choose whether to use a built-in PHP BOSH proxy or not. Remember **it does not** replace a BOSH server. It was only made to allow the usage of cross-domain features of Jappix Mini using obsolete browsers. It is also a good way to use Jappix on standards ports (80 and 443), and to use a secured connection (HTTPS).
-
-**Warning: it is known that some users cannot get the proxy to work (Windows servers are affected). If so, you should try installing cURL for PHP. If it does not fix your issue, you will have to disable it through Jappix Manager (_Configuration_ tab).**
-
-**Notice: it is not recommended to use the built-in proxy with lots of users. Each user generates a PHP process which consumes about 5Mio of memory, and every PHP servers have a maximum number of active processes (generally 4). Consider using this Jappix feature if you are only a few people using the same service!**
-
 ### Manager link
 Choose whether to show a link to the manager or not. It is recommended you disable it if you are providing a public service.
 
@@ -116,6 +109,13 @@ Notice: if you want to use the Jappix.com service, write: _vjud.jappix.com_.
 Write here the BOSH XMPP host. If you want to setup your own BOSH server, please read [[the BOSH server|BoshServer]]. e.g.: _http://server.tld:5280/http-bind_.
 
 Notice: if you want to use the Jappix.com service, write: _https://bind.jappix.com/_.
+
+### Use the built-in BOSH proxy
+Choose whether to use a built-in PHP BOSH proxy or not. Remember **it does not** replace a BOSH server. It was only made to allow the usage of cross-domain features of Jappix Mini using obsolete browsers. It is also a good way to use Jappix on standards ports (80 and 443), and to use a secured connection (HTTPS).
+
+**Warning: it is known that some users cannot get the proxy to work (Windows servers are affected). If so, you should try installing cURL for PHP. If it does not fix your issue, you will have to disable it through Jappix Manager (_Configuration_ tab).**
+
+**Notice: it is not recommended to use the built-in proxy with lots of users. Each user generates a PHP process which consumes about 5Mio of memory, and every PHP servers have a maximum number of active processes (generally 4). Consider using this Jappix feature if you are only a few people using the same service!**
 
 ## Configuration tricks
 
