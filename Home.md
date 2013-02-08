@@ -13,18 +13,19 @@ Welcome to the Jappix documentation!
 * [[Anonymous groupchat client|JappixAnonymous]]
 * [[Login with an external form|ExternalLogin]]
 
-## Administration
+## Developer Resources
+* [[Jappix Mini API|MiniAPI]]
 * [[File get API|GetApi]]
 * [[Use your own music|UseMusic]]
 
-## Get involved
+## Get Involved
 * [[How you can help us|HelpJappix]]
 * [For the developers](http://developer.jappix.org)
 * [[For designers/graphic artist|GraphJappix]]
 * [[For the translators|TranJappix]]
 * [[For the debuggers|DebugJappix]]
 
-## Other information
+## Other Information
 * [[Jappix Plugins|PluginsJappix]]
 * [Public Jappix nodes](http://jappix.net)
 
