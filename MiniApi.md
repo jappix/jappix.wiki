@@ -59,7 +59,7 @@ You can know if there is an active Jappix Mini session by calling **isConnected(
 
 If you detected an active connection (see above), you can then retrieve the connected user information:
 
-* **Full XID**: getXID() - Returns the user XID if not anonymous (example: 'valerian@jappix.com')
+* **XID**: getXID() - Returns the user XID if not anonymous (example: 'valerian@jappix.com')
 * **Username**: getUsername() - Returns the username if not anonymous (example: 'valerian')
 * **Domain**: getDomain() - Returns the domain (example: 'jappix.com')
 * **Password**: getPassword() - Returns the password if not anonymous (example: '123MySuperPassword')
