@@ -84,6 +84,14 @@ The user can be disconnected following this process:
 
 * **Disconnect Jappix Mini**: _disconnectMini_()
 
+## Manage the presence
+
+User presence can be changed anytime using the following function:
+
+* **Update presence**: _presenceMini_(string **_type_**, string **_show_**, bool **_priority_**, string **_status_**, string **_to_**, string **_password_**, bool **_limit_history_**, function **_handler_**)
+
+Note that all the function parameters are facultative. If you want to avoid defining one, just set it to **_undefined_**.
+
 ## Manage the chats
 
 ### Open a new chat/groupchat
