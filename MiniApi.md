@@ -17,9 +17,6 @@ Here is a list of the available globals, with a small explanation of each:
 
 #### Account connection
 
-* **MINI_USER** - Define the XMPP account username _(default: null - example: 'valerian')_
-* **MINI_DOMAIN** - Define the XMPP account domain _(default: null - example: 'jappix.com')_
-* **MINI_PASSWORD** - Define the XMPP account password _(default: null - example: '123MySuperPassword')_
 * **MINI_RESOURCE** - XMPP resource to be used on connection, in XID: user@server.tld/resource _(default: JAPPIX_RESOURCE + ' Mini' - example: 'Movim Website')_
 
 #### Jappix Mini behavior
