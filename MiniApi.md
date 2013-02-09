@@ -4,6 +4,7 @@ Jappix Mini is an embeddable mini chat, traditionally used to do groupchats. You
 
 To achieve such things, you will need to manipulate Jappix Mini from your own JavaScript code. This documentation page describes the functions that can be called from anywhere.
 
+**For website owners: you may be looking for the [Jappix Mini installation doc](JappixMini).**
 
 ## Manage the globals
 
