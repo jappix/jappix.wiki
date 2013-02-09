@@ -16,7 +16,7 @@ To use it on your website, simply put this code on all your page _head_ elements
 <script type="text/javascript">
         jQuery.ajaxSetup({cache: true});
         
-        jQuery.getScript('http://{YOUR_JAPPIX}/php/get.php?l=en&t=js&g=mini.xml', function() {
+        jQuery.getScript('http://my.jappix.tld/php/get.php?l=en&t=js&g=mini.xml', function() {
                 // Define groupchats here
                 MINI_GROUPCHATS = [];
                 MINI_PASSWORDS = [];
