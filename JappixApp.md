@@ -153,3 +153,24 @@ Open the _hosts.xml_ file and change the _<static />_ element content with the d
 You can define an upload host, which will be used to serve them to users. Remember that your main server will still handle uploaded files (because of cross-domain issues for upload process). File will just be shared on the upload domain you defined.
 
 Open the _hosts.xml_ file and change the _<upload />_ element content with the desired server address. e.g.: _http://upload.server.tld/_
+
+### Register API
+You can force registrations to be handled through Jappix built-in Register API, enabling you to lock in-band XMPP registrations and force users to register through your Jappix instance. This helps you fight spam users by adding a small CAPTCHA code that people registering have to fill.
+
+Open the _main.xml_ file and change the _<register_api />_ element content with _on_ or _off_.
+
+**Notice: the Register API will only be used for the XMPP host you defined in your hosts configuration. If it does not match, in-band way will be used. Lock the XMPP host to be sure users cannot register to any other server than yours from your Jappix node.**
+
+### XMPP Daemon
+You can specify which XMPP daemon (XMPPd) you are using, so that the Register API (see above) knows what to do when an user asks to register a new account.
+
+Open the _main.xml_ file and change the _<xmppd />_ element content with your XMPPd name, in lower case. e.g.: _ejabberd_
+
+**Notice: the Register API only supports ejabberd for now. More XMPPd will be added soon.**
+
+### XMPP Daemon Control Command
+You can specify the command to call your XMPPd control interface, so that the Register API (see above) can execute the account registration command when an user requests to.
+
+Open the _main.xml_ file and change the _<xmppd_ctl />_ element content with the absolute path to your XMPPd control command. e.g.: _/usr/sbin/ejabberdctl_
+
+**Notice: the XMPPd control interface will be executed as root: check www-data (your webserver user) is authorized in the sudoers file (important: only allow www-data to use sudo for your XMPPd control tool!). We use sudo to be able to call the control interface from PHP.**
