@@ -173,6 +173,23 @@ Open the _main.xml_ file and change the _<analytics_id />_ element content with 
 
 **Notice: you can get this Tracking ID after you created the appropriate Piwik website to track. Get this ID from the Piwik settings.**
 
+### Advertising
+You can earn money by displaying tiny ads on your Jappix Desktop homepage.
+
+Open the _main.xml_ file and change the _<ads_enable />_ element content with _on_ or _off_.
+
+**Notice: the advertising feature will only work if you toggle it to _on_ and you specify either the Advertising Key (Standard) field or the Advertising Key (Content) field - or both (see below).**
+
+### Advertising Key (Standard)
+You can specify the BackLinks.com standard links key.
+
+Open the _main.xml_ file and change the _<ads_standard />_ element content with your standard links key. e.g.: _YVPQ-39MK-YHG6_
+
+### Advertising Key (Content)
+You can specify the BackLinks.com content links key.
+
+Open the _main.xml_ file and change the _<ads_content />_ element content with your content links key. e.g.: _49B2-3XJB-SYFN_
+
 ### Register API
 You can force registrations to be handled through Jappix built-in Register API, enabling you to lock in-band XMPP registrations and force users to register through your Jappix instance. This helps you fight spam users by adding a small CAPTCHA code that people registering have to fill.
 
