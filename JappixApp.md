@@ -152,6 +152,27 @@ You can define an upload host, which will be used to serve them to users. Rememb
 
 Open the _hosts.xml_ file and change the _<upload />_ element content with the desired server address. e.g.: _http://upload.server.tld/_
 
+### Analytics
+You can track Jappix visitors using Piwik as your analytics system.
+
+Open the _main.xml_ file and change the _<analytics_track />_ element content with _on_ or _off_.
+
+**Notice: the analytics feature will only work if you toggle it to _on_ and you specify both the Analytics URL field and the Analytics Tracking ID (see below).**
+
+### Analytics URL
+You can specify the Piwik URL, so that Jappix can create appropriate tracking code.
+
+Open the _main.xml_ file and change the _<analytics_url />_ element content with your Piwik URL. e.g.: _http://analytics.server.tld/_
+
+**Notice: don't specify the full path to the Piwik tracking script! Jappix only requires the Piwik URL root.**
+
+### Analytics Tracking ID
+You can specify the Piwik Tracking ID, so that Jappix can create appropriate tracking code.
+
+Open the _main.xml_ file and change the _<analytics_id />_ element content with your Piwik Tracking ID. e.g.: _15_
+
+**Notice: you can get this Tracking ID after you created the appropriate Piwik website to track. Get this ID from the Piwik settings.**
+
 ### Register API
 You can force registrations to be handled through Jappix built-in Register API, enabling you to lock in-band XMPP registrations and force users to register through your Jappix instance. This helps you fight spam users by adding a small CAPTCHA code that people registering have to fill.
 
