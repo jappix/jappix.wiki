@@ -93,8 +93,6 @@ Write here the Pubsub XMPP host. If you want to setup your own XMPP server, plea
 
 Notice: if you want to use the Jappix.com service, write: _pubsub.jappix.com_.
 
-## Hosts configuration
-
 ### Anonymous host
 Write here the anonymous XMPP host. If you want to setup your own XMPP server, please read [[the XMPP server|XmppServer]]. e.g.: _anonymous.server.tld_ or _anon.server.tld_.
 
