@@ -25,6 +25,7 @@ Here is a list of the available globals, with a small explanation of each:
 * **MINI_AUTOCONNECT** - Autoconnect on Jappix Mini load _(default: false - example: true)_
 * **MINI_SHOWPANE** - Automatically show the Jappix Mini roster once connected _(default: false - example: true)_
 * **MINI_ANIMATE** - Display an animated chat bubble when Jappix Mini is not connected _(default: false - example: true)_
+* **MINI_DISABLE_MOBILE** - Disable Jappix Mini on mobile devices (phones and tablets) _(default: false - example: true)_
 * **MINI_ERROR_LINK** - Change the link to the support page for users having trouble getting Jappix Mini to work _(default: 'https://mini.jappix.com/issues' - example: 'http://support.company.tld/chat/jappix_mini.html')_
 
 #### Chat configuration
