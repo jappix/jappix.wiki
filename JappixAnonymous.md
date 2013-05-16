@@ -40,6 +40,4 @@ Then, to integrate it, you've got two choices (paste the given HTML code on your
 </form>
 ```
 
-You can use it to join a IRC chan, thanks to the XMPP IRC gateways. You can use our official service's gateway, with this room string: _chan%irc.server.com@irc.jappix.com_. As an example with the Toile-Libre IRC chan, it will give you: _https://jappix.com/?r=toile-libre%irc.toile-libre.org@irc.jappix.com_
-
 Please note that, even though the anonymous mode is enabled, Jappix will be able to work with the "private" mode too.
