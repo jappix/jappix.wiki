@@ -41,6 +41,7 @@ Here is a list of the available globals, with a small explanation of each:
 * **MINI_PASSWORDS** - Passwords linked to the MINI_GROUPCHATS list, for private groupchats _(default: [] - example: [null, 'JappixDevRoomPassword'])_
 * **MINI_SUGGEST_GROUPCHATS** - List of groupchats to be suggested on connect _(default: [] - example: ['mini@muc.jappix.com', 'movim-dev@conference.movim.eu'])_
 * **MINI_SUGGEST_PASSWORDS** - Passwords linked to the MINI_SUGGEST_GROUPCHATS list, for private groupchats _(default: [] - example: [null, 'MovimDevRoomPassword'])_
+* **MINI_GROUPCHAT_PRESENCE** - Log the users who join and leave the room in the chat view, in addition to the roster view for groupchats _(default: false - example: true)_
 
 > **Notice**: remember that for some of them, you will need to call again the functions that use them. If you want to test your dynamic change but you don't know which function to trigger, it is generally recommended to start by disconnecting session and reseting Jappix Mini using disconnectMini() (proper way) or disconnectedMini() (dirty - force - way).
 
