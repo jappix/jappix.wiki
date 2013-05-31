@@ -28,13 +28,13 @@ Then, to integrate it, you've got two choices (paste the given HTML code on your
 
 * A direct URL:
 ```html
-<a href="https://jappix.com/?r=jappix@conference.codingteam.net" target="_new">Join our groupchat</a>
+<a href="https://jappix.com/?r=support@muc.jappix.org" target="_new">Join our groupchat</a>
 ```
 
 * A form:
 ```html
 <form action="https://jappix.com/" method="get">
-        <input type="hidden" name="r" value="jappix@conference.codingteam.net" />
+        <input type="hidden" name="r" value="support@muc.jappix.org" />
         <input type="text" name="n" />
         <input type="submit" value="Go" />
 </form>
