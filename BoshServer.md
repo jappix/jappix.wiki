@@ -71,7 +71,7 @@ For further informations, you can read the official Prosody's [BOSH module docum
 
 ### node-xmpp-bosh (open)
 
-_node-xmpp-bosh_ is based on the nodejs library. It makes it hard to install but really lightweight. Only advanced users with strong UNIX knowledges may install it, but we recommend it for its scalability. By the way, this is the BOSH server which powers https://bind.jappix.com/.
+_node-xmpp-bosh_ is based on the nodejs library. It makes it hard to install but really lightweight. Only advanced users with strong UNIX knowledges may install it, but we recommend it for its scalability.
 
 Download _node-xmpp-bosh_ from the [project page](https://github.com/dhruvbird/node-xmpp-bosh).
 
