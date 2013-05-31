@@ -2,7 +2,7 @@
 
 In the Jappix project, there's a place for everyone of us: if you do not know PHP, JavaScript and so on, you'll find anything else to contribute in.
 
-In fact, if you just want to communicate, you can help the other users by writing the documentation, replying to the forum posts or chatting on our [Jabber conference room](http://codingteam.net/project/jappix/jabber).
+In fact, if you just want to communicate, you can help the other users by writing the documentation, replying to the forum posts or chatting on our XMPP conference room: **support@muc.jappix.org**
 
 Then, if you want to help writing the code, see [our website](http://developer.jappix.org/). We'd be glad if you code some cool stuffs for the project!
 
