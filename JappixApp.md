@@ -106,7 +106,7 @@ Notice: if you want to use the Jappix.com service, write: _vjud.jappix.com_.
 ### BOSH host
 Write here the BOSH XMPP host. If you want to setup your own BOSH server, please read [[the BOSH server|BoshServer]]. e.g.: _http://server.tld:5280/http-bind_.
 
-Notice: if you want to use the Jappix.com service, write: _https://bind.jappix.com/_.
+Notice: if you want to use the Jappix.com service, write: _https://bind.jappix.com/_ (works only with Jappix.com XMPP accounts).
 
 ### Use the built-in BOSH proxy
 Choose whether to use a built-in PHP BOSH proxy or not. Remember **it does not** replace a BOSH server. It was only made to allow the usage of cross-domain features of Jappix Mini using obsolete browsers. It is also a good way to use Jappix on standards ports (80 and 443), and to use a secured connection (HTTPS).
