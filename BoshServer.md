@@ -8,7 +8,7 @@ Please note that your BOSH server **should** take the CORS specification in char
 
 The official Jappix binding (or BOSH) server is available at this address: https://bind.jappix.com/
 
-Please only make a personal usage of our official BOSH server. If you want to use it to let tons of users connection through it, please consider installing your own BOSH server!
+**Note: this is not an open BOSH server. You can only connect to a Jappix.com XMPP account through it. Consider using your own BOSH server for your own Jappix setup (see below).**
 
 ## 2. Use your own BOSH server
 
