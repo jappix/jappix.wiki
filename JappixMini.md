@@ -61,7 +61,7 @@ To specify an user nickname (which can be generated with PHP from a database), y
 
 ### Groupchats to join
 To automatically join groupchats when logged in, add them in the MINI_GROUPCHATS array, like this:
-```MINI_GROUPCHATS = ["jappix@conference.codingteam.net", "movim@muc.jappix.com"];```
+```MINI_GROUPCHATS = ["support@muc.jappix.org", "mini@muc.jappix.com"];```
 
 If you want to specify a password for a room to join, use the MINI_PASSWORDS array, with the elements sorted in the same order as they are in the groupchats array:
 ```MINI_PASSWORDS = ["password_1", "password_2"];```
@@ -70,17 +70,17 @@ Please note that you can safely remove all these stuffs, it will not hurt Jappix
 
 ### Chats to open
 As for groupchats, you can make Jappix Mini open chats with some users once connected. Add them in the MINI_CHATS array, like this:
-```MINI_CHATS = ["vanaryon@jappix.com", "julien@jappix.com"];```
+```MINI_CHATS = ["valerian@jappix.com", "julien@jappix.com"];```
 
 ### Chats to suggest
 To suggest the user a list of chats, add them in the MINI_SUGGEST_CHATS array, like this:
-```MINI_SUGGEST_CHATS = ["vanaryon@jappix.com", "julien@jappix.com"];```
+```MINI_SUGGEST_CHATS = ["valerian@jappix.com", "julien@jappix.com"];```
 
 They will then appear in a list in the Jappix Mini roster, when clicking on the chat join button.
 
 ### Groupchats to suggest
 To suggest the user a list of groupchats, add them in the MINI_SUGGEST_GROUPCHATS array, like this:
-```MINI_SUGGEST_GROUPCHATS = ["jappix@conference.codingteam.net", "movim@muc.jappix.com"];```
+```MINI_SUGGEST_GROUPCHATS = ["support@muc.jappix.org", "mini@muc.jappix.com"];```
 
 They will then appear in a list in the Jappix Mini roster, when clicking on the chat join button.
 
