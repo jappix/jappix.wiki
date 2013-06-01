@@ -171,7 +171,7 @@ The user search feature of Jappix requires the server to provide a directory ser
 
 If not, enable the _mod_vcard_ module by adding a new item to the module list.
 
-## Subdomains on ejabberd
+### Subdomains on ejabberd
 
 Each ejabberd module providing an XMPP service (like a MUC server or a vJUD server) use a subdomain, mapped to your root XMPP domain.
 
