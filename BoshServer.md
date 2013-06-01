@@ -2,7 +2,7 @@
 
 Okay, we're at the most important part of your installation! You've got two choices: you can use the official Jappix BOSH server or use your own BOSH server (more recommended, you should not rely on an external service).
 
-Please note that your BOSH server **should** take the CORS specification in charge. Prosody's BOSH, ejabberd's one, node-xmpp-bosh, Punjab and Palladium work fine with this, but Openfire one doesn't seem to have support for this (in this case, you will need to use a proxy).
+Please note that your BOSH server **should** take the CORS specification in charge. Metronome's BOSH, Prosody's one, ejabberd's one, node-xmpp-bosh, Punjab and Palladium work fine with this, but Openfire one doesn't seem to have support for this (in this case, you will need to use a proxy).
 
 ## 1. Use the official Jappix BOSH server
 
