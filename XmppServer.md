@@ -2,9 +2,16 @@
 
 If you do want to use another XMPP server (actually you want to use your own), you'll have to install it. You have a lot of choices, such as Metronome, ejabberd, Prosody, Tigase, Openfire...
 
-Jappix recommends you Metronome because it was specially modified for Jappix purposes. It is lightweight, easy to install, stable and offer great performances under load. It is fully compatible with all the Jappix tools, mostly you should use it because microblogging doesn't work correctly in Prosody (0.9 and less) and is very slow and heavy on resources in ejabberd. If you want to install it, just enter this command:
+**Jappix recommends you Metronome because it was specially designed for Jappix purposes.** It is lightweight, easy to install, stable and offer great performances under load. It is fully compatible with all the Jappix tools, mostly you should use it because microblogging doesn't work correctly in Prosody (0.9 and less) and is very slow and heavy on resources in ejabberd. If you want to install it, just enter this command:
 
 ## Metronome
+
+### Get Metronome
+
+* Homepage: http://www.lightwitch.org/metronome
+* Source: https://code.lightwitch.org/metronome/
+* Clone: *hg clone https://code.lightwitch.org/metronome/*
+* Download: https://code.lightwitch.org/metronome/archive/tip.zip
 
 ### Install Metronome
 
