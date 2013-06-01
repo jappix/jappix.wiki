@@ -15,6 +15,20 @@ If you do want to use another XMPP server (actually you want to use your own), y
 
 ### Install Metronome
 
+#### Dependencies
+
+...
+
+#### Clone source
+
+...
+
+#### Build source
+
+...
+
+#### Install build
+
 ...
 
 ### Configure Metronome
