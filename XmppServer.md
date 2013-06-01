@@ -70,7 +70,7 @@ Execute the following command (here for Debian and Ubuntu systems):
 
 > ./configure --ostype=debian
 
-Then, let's compile the code (it should be fast, since only the core is writted in C):
+Then, let's compile the code (it should be fast, since only the core is written in C):
 
 > make clean; make
 
