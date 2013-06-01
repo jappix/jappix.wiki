@@ -64,9 +64,9 @@ Then, we'll clone Metronome source in the /opt Linux directory, which is best su
 
 #### Build source
 
-Once we got a copy of Metronome code, we need to configure and compile it.
+Once we got a copy of Metronome code, we need to configure it and compile it.
 
-Execute the following commands (here for Debian and Ubuntu systems):
+Execute the following command (here for Debian and Ubuntu systems):
 
 > ./configure --ostype=debian
 
