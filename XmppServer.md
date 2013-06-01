@@ -93,14 +93,14 @@ Then, edit it and change all "jappix.com" domain name entries with your own doma
 If you need help configuring Metronome, please refer to [Metronome configuration help page](http://www.lightwitch.org/metronome/documentation)
 
 
-## Subdomains on Metronome
+### Subdomains on Metronome
 
 Please check that all the XMPP subdomains that you server are configured in DNS as Internet-accessible services.
 
 If you don't add any DNS entry for a service like muc.jappix.tld, other external server users like those on jappix.com will not be able to join chatrooms hosted on your MUC service.
 
 
-## Update Metronome
+### Update Metronome
 
 In case you want to update your Metronome server, here are the instructions:
 
