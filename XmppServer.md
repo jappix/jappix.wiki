@@ -46,7 +46,7 @@ You are done, you can move to next part now ;)
 
 Now you can install all required Metronome packages. Execute the following command:
 
-> apt-get install lua5.1 liblua5.1-dev libidn11-dev libssl-dev lua-zlib lua-expat lua-event lua-socket-prosody lua-sec-prosody
+> sudo apt-get install lua5.1 liblua5.1-dev libidn11-dev libssl-dev lua-zlib lua-expat lua-event lua-socket-prosody lua-sec-prosody
 
 *Note that we install lua-socket and lua-sec from Prosody's PP, since they offer great performance improvements, as well as lowered memory consumption under load.*
 
@@ -55,7 +55,7 @@ Now you can install all required Metronome packages. Execute the following comma
 
 In order to clone the source, you need to have Mercurial available on your server. If not, execute:
 
-> apt-get install mercurial
+> sudo apt-get install mercurial
 
 Then, we'll clone Metronome source in the /opt Linux directory, which is best suited for custom-installed software:
 
