@@ -2,9 +2,31 @@
 
 You can integrate Jappix on your website by enabling the anonymous mode, allowing your server auto-creating anonymous account.
 
-## ejabberd configuration
+## XMPP server configuration
 
-In a first, we have to add a line to the configuration file of our XMPP server: ejabberd. If you do not use it, please refer to your own XMPP server documentation ([Prosody](http://prosody.im/doc/anonymous_logins)).
+### Metronome
+
+We first need to add our anonymous host. Open your configuration file that should be in _/usr/local/etc/metronome/metronome.cfg.lua_ and paste the VirtualHost configuration:
+
+```lua
+VirtualHost "anonymous.jappix.com"
+	enabled = true
+	authentication = "anonymous"
+	allow_anonymous_multiresourcing = true
+	allow_anonymous_s2s = true
+	anonymous_jid_gentoken = "Jappix Anonymous User"
+	anonymous_randomize_for_loopback = true
+```
+
+Then make your changes and restart Metronome:
+
+```bash
+sudo metronomectl restart
+```
+
+### ejabberd
+
+In a first, we have to add a line to the configuration file of our XMPP server: ejabberd.
 
 Open _/etc/ejabberd/ejabberd.cfg_ and paste this line into your virtual host definition (replace _example.org_ with your hostname):
 ```erlang
@@ -18,7 +40,24 @@ Then, restart ejabberd to reload your configuration:
 ```bash
 sudo /etc/init.d/ejabberd restart
 ```
-You're done!
+
+### Prosody
+
+We first need to add our anonymous host. Open your configuration file that should be in _/etc/prosody/prosody.cfg.lua_ and paste the VirtualHost configuration:
+
+```lua
+VirtualHost "anonymous.jappix.com"
+	enabled = true
+	authentication = "anonymous"
+	allow_anonymous_multiresourcing = true
+	allow_anonymous_s2s = true
+```
+
+Then make your changes and restart Prosody:
+
+```bash
+sudo prosodyctl restart
+```
 
 ## Jappix configuration
 
