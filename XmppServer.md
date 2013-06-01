@@ -123,9 +123,9 @@ For further error logs, check /var/log/metronome/metronome.err which contains se
 
 ### Subdomains on Metronome
 
-Please check that all the XMPP subdomains that you server are configured in DNS as Internet-accessible services.
+Please check that all the XMPP subdomains that you serve are configured in DNS as Internet-accessible network services.
 
-If you don't add any DNS entry for a service like muc.jappix.tld, other external server users like those on jappix.com will not be able to join chatrooms hosted on your MUC service.
+If you don't add any DNS entry for a service like muc.example.tld, other external server users like those on jappix.com will not be able to join chatrooms hosted on your MUC service.
 
 
 ### Update Metronome
