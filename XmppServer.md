@@ -48,7 +48,7 @@ Now you can install all required Metronome packages. Execute the following comma
 
 > apt-get install lua5.1 liblua5.1-dev libidn11-dev libssl-dev lua-zlib lua-expat lua-event lua-socket-prosody lua-sec-prosody
 
-*Note that we install lua-socket and lua-sec from Prosody's PP, since they offer great performance improvements, as well as lowered memory consuption under load.*
+*Note that we install lua-socket and lua-sec from Prosody's PP, since they offer great performance improvements, as well as lowered memory consumption under load.*
 
 
 #### Clone source
