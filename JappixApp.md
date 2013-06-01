@@ -39,7 +39,7 @@ Paste here your Jappix service legal disclaimer page URL. It is recommended to h
 The default connection resource for the users who login through your Jappix node. Can be changed by the user using the connection form. This applies to Jappix Desktop, Jappix Mobile and Jappix Mini. e.g.: _user@server.tld/Resource (stamp)_.
 
 ### Lock the host
-Choose whether to allow users to login to the XMPP server they want or not. You should enable it if using a restricted BOSH (ejabberd/Prosody/Openfire's internal BOSH).
+Choose whether to allow users to login to the XMPP server they want or not. You should enable it if using a restricted BOSH (Metronome/ejabberd/Prosody/Openfire's internal BOSH).
 
 ### Anonymous mode
 Choose whether to allow anonymous mode or not, using the defined anonymous XMPP host. This applies to Jappix Desktop, Jappix Mobile and Jappix Mini.
@@ -99,7 +99,7 @@ Write here the anonymous XMPP host. If you want to setup your own XMPP server, p
 Notice: if you want to use the Jappix.com service, write: _anonymous.jappix.com_. To use it, you must also use our own BOSH service.
 
 ### Directory host
-Write here the directory XMPP host (VJUD). If you want to setup your own XMPP server, please read [[the XMPP server|XmppServer]]. Remember only ejabberd implements this, if you are using another XMPP server, you'd better use our own VJUD service e.g.: _vjud.server.tld_ or _users.server.tld_.
+Write here the directory XMPP host (VJUD). If you want to setup your own XMPP server, please read [[the XMPP server|XmppServer]]. Remember only Metronome and ejabberd implement this, if you are using another XMPP server, you'd better use our own VJUD service e.g.: _vjud.server.tld_ or _users.server.tld_.
 
 Notice: if you want to use the Jappix.com service, write: _vjud.jappix.com_.
 
@@ -200,14 +200,14 @@ Open the _main.xml_ file and change the _<register_api />_ element content with 
 ### XMPP Daemon
 You can specify which XMPP daemon (XMPPd) you are using, so that the Register API (see above) knows what to do when an user asks to register a new account.
 
-Open the _main.xml_ file and change the _<xmppd />_ element content with your XMPPd name, in lower case. e.g.: _ejabberd_
+Open the _main.xml_ file and change the _<xmppd />_ element content with your XMPPd name, in lower case. e.g.: _metronome_
 
-**Notice: the Register API only supports ejabberd and Metronome for now. More XMPPd will be added soon.**
+**Notice: the Register API only supports Metronome and ejabberd for now.**
 
 ### XMPP Daemon Control Command
 You can specify the command to call your XMPPd control interface, so that the Register API (see above) can execute the account registration command when an user requests to.
 
-Open the _main.xml_ file and change the _<xmppd_ctl />_ element content with the absolute path to your XMPPd control command. e.g.: _/usr/sbin/ejabberdctl_
+Open the _main.xml_ file and change the _<xmppd_ctl />_ element content with the absolute path to your XMPPd control command. e.g.: _/usr/local/bin/metronomectl_
 
 **Notice: the XMPPd control interface will be executed as root: check www-data (your webserver user) is authorized in the sudoers file (important: only allow www-data to use sudo for your XMPPd control tool!). We use sudo to be able to call the control interface from PHP.**
 
