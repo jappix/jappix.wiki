@@ -12,7 +12,7 @@ Jappix recommends you Metronome because it was specially modified for Jappix pur
 
 ### Configure Metronome
 
-**You can [download the Jappix.com Metronome configuration file](https://github.com/jappix/jappix-tools/tree/master/metronome/metronome.cfg.lua) (metronome.cfg.lua). This is the best example we can provide, fully working with Jappix. Feel free to reuse it for your personal usage, just change the jappix.com domain (and its subdomains) into your own.**
+**You can [download the Jappix.com Metronome configuration file](https://github.com/jappix/jappix-tools/blob/master/metronome/configs/config_metronome.cfg.lua) (metronome.cfg.lua). This is the best example we can provide, fully working with Jappix. Feel free to reuse it for your personal usage, just change the jappix.com domain (and its subdomains) into your own.**
 
 #### Registration module
 
@@ -46,7 +46,7 @@ If you need help with the configuration, please follow this (French, sorry) help
 
 ### Configure ejabberd
 
-**You can [download the Jappix.com ejabberd configuration file](https://github.com/jappix/jappix-tools/tree/master/ejabberd/ejabberd.cfg.lua) (ejabberd.cfg.lua). This is the best example we can provide, fully working with Jappix. Feel free to reuse it for your personal usage, just change the jappix.com domain (and its subdomains) into your own.**
+**You can [download the Jappix.com ejabberd configuration file](https://github.com/jappix/jappix-tools/blob/master/ejabberd/configs/config_ejabberd.cfg.txt) (ejabberd.cfg). This is the best example we can provide, fully working with Jappix. Feel free to reuse it for your personal usage, just change the jappix.com domain (and its subdomains) into your own.**
 
 #### Registration module
 
