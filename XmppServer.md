@@ -82,15 +82,43 @@ Finally, we proceed Metronome install:
 > sudo make install
 
 
+#### Init.d script
+
+And then, we setup an init.d script, so that Metronome can start on server boot:
+
+Download our [Metronome init.d script](https://github.com/jappix/jappix-tools/blob/master/metronome/configs/init.d_metronome) and rename it to "metronome".
+
+Then, upload it to your server in */etc/init.d* and apply the following command on it:
+
+> sudo chmod +x /etc/init.d/metronome
+
+To make it start on boot, execute the following command:
+
+> sudo update-rc.d metronome defaults
+
+Don't launch it yet, we'll configure Metronome before it is first started.
+
+
 ### Configure Metronome
 
 **You can [download the Jappix.com Metronome configuration file](https://github.com/jappix/jappix-tools/blob/master/metronome/configs/config_metronome.cfg.lua) (metronome.cfg.lua). This is the best example we can provide, fully working with Jappix. Feel free to reuse it for your personal usage, just change the jappix.com domain (and its subdomains) into your own.**
 
-Copy the example configuration file you downloaded above in /usr/local/etc/metronome/ and replace the existing one.
+Copy the example configuration file you downloaded above in */usr/local/etc/metronome/* and replace the existing one.
 
 Then, edit it and change all "jappix.com" domain name entries with your own domain name. Feel free to tune it to suit your needs.
 
-If you need help configuring Metronome, please refer to [Metronome configuration help page](http://www.lightwitch.org/metronome/documentation)
+If you need help configuring Metronome, please refer to [Metronome configuration help page](http://www.lightwitch.org/metronome/documentation).
+
+
+### Start Metronome
+
+When you're done with Metronome configuration, you can launch it calling:
+
+> sudo /etc/init.d/metronome start
+
+If it appends error, check all dependencies are satisfied. If it just timeouts and cannot start, the init.d script probably cannot create the PID file in /var/run.
+
+For further error logs, check /var/log/metronome/metronome.err which contains server-wide (top-level and all modules) error logs.
 
 
 ### Subdomains on Metronome
