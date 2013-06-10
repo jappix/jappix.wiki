@@ -2,6 +2,6 @@
 
 Help Jappix conquer the world with fresh new translations !  8)
 
-Please note that you should not use automatic translators like Google Translate, because it gives weird things that have no sense.
+**Translate Jappix in your language [https://www.transifex.com/projects/p/jappix/](using Transifex, an online translation service).**
 
-**We're currently trying a new service for the translations. If you're interested to help us, please [contact us](https://project.jappix.com/contact) and we will send you some instructions ;)**
+Please note that you should not use automatic translators like Google Translate, because it gives weird things that have no sense.
