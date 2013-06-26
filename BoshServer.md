@@ -14,9 +14,9 @@ The official Jappix binding (or BOSH) server is available at this address: https
 
 There are two BOSH servers types, that we call _local_ and _open_. Please consider that the _local_ BOSH servers will only allow local connections. It means that, if my XMPP domain is _plop.org_ and a friend wants to connect his _pouet.com_ XMPP domain through my own Jappix installation, it will be impossible. On the contrary, the _open_ BOSH servers will allow connections to any domain, local and through the Internet.
 
-### Metronome (local)
+### Jappix-xmppd (local)
 
-In the Metronome configuration file, add the following code to your modules list:
+In the Jappix-xmppd configuration file, add the following code to your modules list:
 
 ```lua
 modules_enabled = {
