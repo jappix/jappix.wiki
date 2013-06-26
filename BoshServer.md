@@ -108,7 +108,7 @@ Then, extract the package you just downloaded and open the _INSTALL.txt_ file. R
 
 <s>**Warning: if _node-xmpp-bosh_ crashes when calling the StartTLS functions, you may consider using an older _nodejs_ (version 0.4.7 is recommended) in replacement of the latest version you got (in which the TLS API was changed). See [this bug report](https://github.com/astro/node-xmpp/issues/21) for more information.**</s>
 
-The latest version of node-xmpp-bosh handles TLS for all versions of node.js >= 0.4.2 correctly, but it is recommended that you use the latest stable version.
+The latest version of node-xmpp-bosh handles TLS for all versions of node.js >= 0.4.2 correctly, but it is recommended that you use the latest stable version. If you are having blank pages issues on BOSH (empty HTTP responses) after a while, we recommend that you downgrade node.js to v0.8 (latest from this branch).
 
 ### Punjab (open)
 
