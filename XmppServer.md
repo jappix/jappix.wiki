@@ -15,6 +15,15 @@ If you do want to use another XMPP server (actually you want to use your own), y
 
 ### Install Metronome
 
+#### UNIX user/group
+
+Metronome runs (by default) on the metronome:metronome UNIX user/group pair.
+
+To create this user/group pair, run:
+
+> sudo adduser --no-create-home --disabled-login --gecos 'Metronome' metronome
+
+
 #### Dependencies
 
 Metronome requires Lua and a few Lua libs to work. This help is for Debian 7 and Ubuntu 12.04 or higher, if you're on another system, it's up to you to find the appropriate packages to install.
