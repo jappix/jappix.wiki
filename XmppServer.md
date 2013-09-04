@@ -10,6 +10,7 @@ If you do want to use another XMPP server (actually you want to use your own), y
 
 * Homepage: http://www.lightwitch.org/metronome
 * Source: https://code.lightwitch.org/metronome/
+* Repository on github (additional, source): https://github.com/maranda/metronome
 * Clone: *hg clone https://code.lightwitch.org/metronome/*
 * Download: https://code.lightwitch.org/metronome/archive/tip.zip
 
