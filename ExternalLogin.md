@@ -1,6 +1,6 @@
 # Login with an external form
 
-You can use our external login feature (introduced in 0.9.2) to implement an external login form. We provide a secure and clean way to do this.
+We provide an external login feature (introduced in 0.9.2) to implement an external login form.
 
 ## URL basics
 
@@ -17,9 +17,9 @@ Here are two URL examples:
 
 > https://jappix.com/?u=user2@server.tld&q=my_wonderful_password&h=1
 
-The first example will login user1@server.tld to Jappix, saving his credentials for later access (with no parameter in the URL), but will not hide his credentials in the URL. This is not really secure.
+The first example will login user1@server.tld to Jappix, saving his credentials for later access (with no parameter in the URL), but will not hide his credentials in the URL.
 
-The second example will login user2@server.tld to Jappix, also saving his credentials for later access, but is much more secure. Once Jappix will get these credentials saved in the local database, it will redirect the user to a clean URL without any of these parameters. The user will then get a clean URL like:
+The second example will login user2@server.tld to Jappix using an encrypted connection, also saving his credentials for later access. Once Jappix will get these credentials saved in the local database, it will redirect the user to a clean URL without any of these parameters. The user will then get a clean URL like:
 
 > https://jappix.com/
 
@@ -37,3 +37,7 @@ Here is a form HTML code example that you can implement in your website to use t
 	<input type="submit" value="Login" />
 </form>
 ```
+
+## Security Considerations
+
+You should be aware that since the *GET* method is used the login credentials might end being *recorded in the browser history*, so this feature should be used only in absolutely trusted environments and not <b>anywhere else</b>.
