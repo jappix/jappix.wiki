@@ -40,4 +40,4 @@ Here is a form HTML code example that you can implement in your website to use t
 
 ## Security Considerations
 
-You should be aware that since the *GET* method is used the login credentials might end being *recorded in the browser history*, so this feature should be used only in absolutely trusted environments and not <b>anywhere else</b>.
+You should be aware that since the *GET* method is used the login credentials might end being *recorded in the browser history* (which could put sensitive data at risk irregardless of encryption), so this feature should be used only in <b>absolutely trusted</b> environments and <b>not anywhere else</b>.
