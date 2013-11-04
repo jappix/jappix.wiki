@@ -104,7 +104,9 @@ Write here the directory XMPP host (VJUD). If you want to setup your own XMPP se
 Notice: if you want to use the Jappix.com service, write: _vjud.jappix.com_.
 
 ### STUN host
-Write here the STUN host, which is used for clients to discover their local & Internet IPs as well as their opened Internet ports. Required in most environments when calling someone using Jingle. e.g.: _stun.jappix.com_.
+Write here the STUN host, which is used for clients to discover their local & Internet IPs as well as their opened Internet ports. Required in most environments when calling someone using Jingle. e.g.: _stun.server.tld_.
+
+Notice: if you want to use the Jappix.com service, write: _stun.jappix.com_.
 
 ### BOSH host
 Write here the BOSH XMPP host. If you want to setup your own BOSH server, please read [[the BOSH server|BoshServer]]. e.g.: _http://server.tld:5280/http-bind_.
