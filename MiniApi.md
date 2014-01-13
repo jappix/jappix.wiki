@@ -53,22 +53,22 @@ This means you can know what is the XID of the current logged in user and what i
 
 #### Know if there is an active connection
 
-You can know if there is an active Jappix Mini session by calling **isConnected()** (returns: true or false).
+You can know if there is an active Jappix Mini session by calling **JappixCommon.isConnected()** (returns: true or false).
 
 #### Retrieve the connected user information
 
 If you detected an active connection (see above), you can then retrieve the connected user information:
 
-* **XID**: getXID() - Returns the user XID if not anonymous (example: 'valerian@jappix.com')
-* **Username**: getUsername() - Returns the username if not anonymous (example: 'valerian')
-* **Domain**: getDomain() - Returns the domain (example: 'jappix.com')
-* **Password**: getPassword() - Returns the password if not anonymous (example: '123MySuperPassword')
-* **Ressource**: getResource() - Returns the resource (example: 'Jappix Mini (29238281)')
+* **XID**: JappixCommon.getXID() - Returns the user XID if not anonymous (example: 'valerian@jappix.com')
+* **Username**: JappixCommon.getUsername() - Returns the username if not anonymous (example: 'valerian')
+* **Domain**: JappixCommon.getDomain() - Returns the domain (example: 'jappix.com')
+* **Password**: JappixCommon.getPassword() - Returns the password if not anonymous (example: '123MySuperPassword')
+* **Ressource**: JappixCommon.getResource() - Returns the resource (example: 'Jappix Mini (29238281)')
 
 You can also filter the XID address:
 
-* **Bare XID**: bareXID(getXID()) - Returns the normalized XID without the resource part
-* **Full XID**: fullXID(getXID() + '/' + getResource()) - Returns the normalized XID with the resource part
+* **Bare XID**: JappixCommon.bareXID(getXID()) - Returns the normalized XID without the resource part
+* **Full XID**: JappixCommon.fullXID(getXID() + '/' + JappixCommon.getResource()) - Returns the normalized XID with the resource part
 
 
 ## Manage the connection
@@ -91,7 +91,7 @@ The user can be disconnected following this process:
 
 User presence can be changed anytime using the following function:
 
-* **Update presence**: _presenceMini_(string **_type_**, string **_show_**, bool **_priority_**, string **_status_**, string **_to_**, string **_password_**, bool **_limit_history_**, function **_handler_**)
+* **Update presence**: _JappixMini.presence_(string **_type_**, string **_show_**, bool **_priority_**, string **_status_**, string **_to_**, string **_password_**, bool **_limit_history_**, function **_handler_**)
 
 Note that all the function parameters are facultative. If you want to avoid defining one, just set it to **_undefined_**.
 
@@ -101,7 +101,7 @@ Note that all the function parameters are facultative. If you want to avoid defi
 
 You can initiate a new chat calling:
 
-* **New chat**: _chatMini_(string type, string xid, string nick, string hash, string pwd, bool show_pane) - _example: JappixMini.chat('groupchat', 'movim@conference.movim.eu', 'Valerian', hex_md5('movim@conference.movim.eu'))_
+* **New chat**: _JappixMini.chat_(string type, string xid, string nick, string hash, string pwd, bool show_pane) - _example: JappixMini.chat('groupchat', 'movim@conference.movim.eu', 'Valerian', hex_md5('movim@conference.movim.eu'))_
 
 ## Manage the UI
 
