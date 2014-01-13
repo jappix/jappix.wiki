@@ -65,43 +65,43 @@ Note that the default BOSH server you put in the hosts configuration will be use
 ## Configuration
 
 ### Account connection
-Then, simply fill the launchMini() function with the correct parameters. You can use PHP to fill this in your HTML page, depending on the website user who is logged in. Please note that if you use anonymous login, only put the domain, like this:
-```launchMini(false, true, "anonymous.jappix.com");```
+Then, simply fill the JappixMini.launch() function with the correct parameters. You can use PHP to fill this in your HTML page, depending on the website user who is logged in. Please note that if you use anonymous login, only put the domain, like this:
+```JappixMini.({ /* options */ });```
 
 ### User nickname
 To specify an user nickname (which can be generated with PHP from a database), you can use the _MINI_NICKNAME_ global. Please note that you can safely remove it and the account nick will be used.
 
 ### Groupchats to join
-To automatically join groupchats when logged in, add them in the MINI_GROUPCHATS array, like this:
-```MINI_GROUPCHATS = ["support@muc.jappix.org", "mini@muc.jappix.com"];```
+To automatically join groupchats when logged in, add them in the **opts.application.groupchat.open** array, like this:
+```**opts.application.groupchat.open** = ["support@muc.jappix.org", "mini@muc.jappix.com"];```
 
-If you want to specify a password for a room to join, use the MINI_PASSWORDS array, with the elements sorted in the same order as they are in the groupchats array:
-```MINI_PASSWORDS = ["password_1", "password_2"];```
+If you want to specify a password for a room to join, use the **opts.application.groupchat.open_passwords** array, with the elements sorted in the same order as they are in the groupchats array:
+```**opts.application.groupchat.open_passwords** = ["password_1", "password_2"];```
 
 Please note that you can safely remove all these stuffs, it will not hurt Jappix Mini!
 
 ### Chats to open
 As for groupchats, you can make Jappix Mini open chats with some users once connected. Add them in the MINI_CHATS array, like this:
-```MINI_CHATS = ["valerian@jappix.com", "julien@jappix.com"];```
+```**opts.application.chat.open** = ["valerian@jappix.com", "julien@jappix.com"];```
 
 ### Chats to suggest
-To suggest the user a list of chats, add them in the MINI_SUGGEST_CHATS array, like this:
-```MINI_SUGGEST_CHATS = ["valerian@jappix.com", "julien@jappix.com"];```
+To suggest the user a list of chats, add them in the **opts.application.chat.suggest** array, like this:
+```**opts.application.chat.suggest** = ["valerian@jappix.com", "julien@jappix.com"];```
 
 They will then appear in a list in the Jappix Mini roster, when clicking on the chat join button.
 
 ### Groupchats to suggest
-To suggest the user a list of groupchats, add them in the MINI_SUGGEST_GROUPCHATS array, like this:
-```MINI_SUGGEST_GROUPCHATS = ["support@muc.jappix.org", "mini@muc.jappix.com"];```
+To suggest the user a list of groupchats, add them in the **opts.application.groupchat.suggest** array, like this:
+```**opts.application.groupchat.suggest** = ["support@muc.jappix.org", "mini@muc.jappix.com"];```
 
 They will then appear in a list in the Jappix Mini roster, when clicking on the chat join button.
 
-If you want to specify a password for a room to join, use the MINI_SUGGEST_PASSWORDS array, with the elements sorted in the same order as they are in the groupchat suggest array:
-```MINI_SUGGEST_PASSWORDS = ["password_1", "password_2"];```
+If you want to specify a password for a room to join, use the **opts.application.groupchat.suggest_passwords** array, with the elements sorted in the same order as they are in the groupchat suggest array:
+```**opts.application.groupchat.suggest_passwords**  = ["password_1", "password_2"];```
 
 ### Extra-features
 
-You can call the _disconnectMini()_ function anytime and anywhere to reset Jappix Mini to its initial look and disconnect the user (if logged in).
+You can call the _JappixMini.disconnect()_ function anytime and anywhere to reset Jappix Mini to its initial look and disconnect the user (if logged in).
 
 ## Usage
 
