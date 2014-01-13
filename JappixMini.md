@@ -11,12 +11,12 @@ To provide your users a mini-chat, similar to the one Facebook designed, we buil
 To use it on your website, simply put this code on all your page _head_ elements:
 
 ```html
-<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
 
 <script type="text/javascript">
         jQuery.ajaxSetup({cache: true});
         
-        jQuery.getScript('http://my.jappix.tld/php/get.php?l=en&t=js&g=mini.xml', function() {
+        jQuery.getScript('http://my.jappix.tld/php/get.php?l=en&t=javascripts&g=mini.xml', function() {
                 // Define groupchats here
                 MINI_GROUPCHATS = [];
                 MINI_PASSWORDS = [];
@@ -36,10 +36,28 @@ To use it on your website, simply put this code on all your page _head_ elements
                 // Override the default session resource
                 MINI_RESOURCE = "MyOwnResource";
                 
-                // Connect the user (autoconnect, show_pane, domain, username, password)
-                // Notice: put true/false to autoconnect and show_pane
+                // Connect the user
                 // Notice: exclude "user" and "password" if using anonymous login
-                launchMini(false, true, "jappix.com", "user", "password");
+                JappixMini.launch({
+                	connection: {
+				user: 'user',
+				password: 'password',
+				domain: 'jappix.com',
+				resource: 'MyOwnResource'
+                	},
+                	
+                	application: {
+				network: {
+					autoconnect: false
+				},
+				
+				interface: {
+					showpane: true
+				}
+                	},
+
+
+                });
         });
 </script>
 ```
