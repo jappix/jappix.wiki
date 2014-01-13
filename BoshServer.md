@@ -187,6 +187,7 @@ Add this in your configuration:
 ```
 location /http-bind/ {
         proxy_pass http://127.0.0.1:5280/http-bind/;
+        proxy_set_header Host $host;
         proxy_method POST;
         proxy_buffering off;
         tcp_nodelay on;
