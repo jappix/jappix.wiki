@@ -73,31 +73,31 @@ To specify an user nickname (which can be generated with PHP from a database), y
 
 ### Groupchats to join
 To automatically join groupchats when logged in, add them in the **opts.application.groupchat.open** array, like this:
-```**opts.application.groupchat.open** = ["support@muc.jappix.org", "mini@muc.jappix.com"];```
+```opts.application.groupchat.open = ["support@muc.jappix.org", "mini@muc.jappix.com"];```
 
 If you want to specify a password for a room to join, use the **opts.application.groupchat.open_passwords** array, with the elements sorted in the same order as they are in the groupchats array:
-```**opts.application.groupchat.open_passwords** = ["password_1", "password_2"];```
+```opts.application.groupchat.open_passwords = ["password_1", "password_2"];```
 
 Please note that you can safely remove all these stuffs, it will not hurt Jappix Mini!
 
 ### Chats to open
 As for groupchats, you can make Jappix Mini open chats with some users once connected. Add them in the MINI_CHATS array, like this:
-```**opts.application.chat.open** = ["valerian@jappix.com", "julien@jappix.com"];```
+```opts.application.chat.open = ["valerian@jappix.com", "julien@jappix.com"];```
 
 ### Chats to suggest
 To suggest the user a list of chats, add them in the **opts.application.chat.suggest** array, like this:
-```**opts.application.chat.suggest** = ["valerian@jappix.com", "julien@jappix.com"];```
+```opts.application.chat.suggest = ["valerian@jappix.com", "julien@jappix.com"];```
 
 They will then appear in a list in the Jappix Mini roster, when clicking on the chat join button.
 
 ### Groupchats to suggest
 To suggest the user a list of groupchats, add them in the **opts.application.groupchat.suggest** array, like this:
-```**opts.application.groupchat.suggest** = ["support@muc.jappix.org", "mini@muc.jappix.com"];```
+```opts.application.groupchat.suggest = ["support@muc.jappix.org", "mini@muc.jappix.com"];```
 
 They will then appear in a list in the Jappix Mini roster, when clicking on the chat join button.
 
 If you want to specify a password for a room to join, use the **opts.application.groupchat.suggest_passwords** array, with the elements sorted in the same order as they are in the groupchat suggest array:
-```**opts.application.groupchat.suggest_passwords**  = ["password_1", "password_2"];```
+```opts.application.groupchat.suggest_passwords = ["password_1", "password_2"];```
 
 ### Extra-features
 
