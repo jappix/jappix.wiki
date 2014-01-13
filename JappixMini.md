@@ -17,47 +17,41 @@ To use it on your website, simply put this code on all your page _head_ elements
         jQuery.ajaxSetup({cache: true});
         
         jQuery.getScript('http://my.jappix.tld/php/get.php?l=en&t=javascripts&g=mini.xml', function() {
-                // Define groupchats here
-                MINI_GROUPCHATS = [];
-                MINI_PASSWORDS = [];
-                
-                // Define chats here
-                MINI_CHATS = [];
-                
-                // Add an animation
-                MINI_ANIMATE = true;
-                
-                // Define the user nickname
-                MINI_NICKNAME = "Nickname";
-                
-                // Random user nickname (if no nickname)
-                MINI_RANDNICK = true;
-                
-                // Override the default session resource
-                MINI_RESOURCE = "MyOwnResource";
-                
-                // Connect the user
+                // Configure application & connect user
                 // Notice: exclude "user" and "password" if using anonymous login
                 JappixMini.launch({
-                	connection: {
+			connection: {
 				user: 'user',
 				password: 'password',
 				domain: 'jappix.com',
 				resource: 'MyOwnResource'
-                	},
-                	
-                	application: {
+			},
+			
+			application: {
 				network: {
 					autoconnect: false
 				},
-				
+
 				interface: {
-					showpane: true
+					showpane: true,
+					animate: true
+				},
+
+				user: {
+					random_nickname: true,
+					nickname: 'Nickname'
+				},
+
+				chat: {
+					open: []
+				},
+
+				groupchat: {
+					open: [],
+					open_passwords: []
 				}
-                	},
-
-
-                });
+			}
+		});
         });
 </script>
 ```
