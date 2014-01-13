@@ -15,7 +15,7 @@ Welcome to the Jappix documentation!
 
 ## Developer Resources
 * [Jappix Mini API](MiniAPI)
-* [File get API](GetApi)
+* [File Get API](GetApi)
 * [Use your own music](UseMusic)
 
 ## Get Involved
