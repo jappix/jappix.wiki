@@ -43,7 +43,7 @@ Here is a list of the available globals, with a small explanation of each:
 * **MINI_SUGGEST_PASSWORDS** - Passwords linked to the MINI_SUGGEST_GROUPCHATS list, for private groupchats _(default: [] - example: [null, 'MovimDevRoomPassword'])_
 * **MINI_GROUPCHAT_PRESENCE** - Log the users who join and leave the room in the chat view, in addition to the roster view for groupchats _(default: false - example: true)_
 
-> **Notice**: remember that for some of them, you will need to call again the functions that use them. If you want to test your dynamic change but you don't know which function to trigger, it is generally recommended to start by disconnecting session and reseting Jappix Mini using disconnectMini() (proper way) or disconnectedMini() (dirty - force - way).
+> **Notice**: remember that for some of them, you will need to call again the functions that use them. If you want to test your dynamic change but you don't know which function to trigger, it is generally recommended to start by disconnecting session and reseting Jappix Mini using JappixMini.disconnect() (proper way) or JappixMini.disconnect() (dirty - force - way).
 
 ### Context
 
@@ -79,13 +79,13 @@ The Jappix Mini connection can be managed from anywhere. Please see functions ab
 
 The user can be connected following this process:
 
-* **Launch Jappix Mini**: _launchMini_(bool **_autoconnect_**, bool **_show_pane_**, string **_domain_**, string **_user_**, string **_password_**) - _example: launchMini(false, true, "jappix.com", "valerian", "123MySuperPassword")_
+* **Launch Jappix Mini**: _JappixMini.launch_(object **_options_**) - _example: JappixMini.launch(options)_
 
 ### Disconnect the user
 
 The user can be disconnected following this process:
 
-* **Disconnect Jappix Mini**: _disconnectMini_()
+* **Disconnect Jappix Mini**: _JappixMini.disconnect_()
 
 ## Manage the presence
 
@@ -101,7 +101,7 @@ Note that all the function parameters are facultative. If you want to avoid defi
 
 You can initiate a new chat calling:
 
-* **New chat**: _chatMini_(string type, string xid, string nick, string hash, string pwd, bool show_pane) - _example: chatMini('groupchat', 'movim@conference.movim.eu', 'Valerian', hex_md5('movim@conference.movim.eu'))_
+* **New chat**: _chatMini_(string type, string xid, string nick, string hash, string pwd, bool show_pane) - _example: JappixMini.chat('groupchat', 'movim@conference.movim.eu', 'Valerian', hex_md5('movim@conference.movim.eu'))_
 
 ## Manage the UI
 
@@ -111,8 +111,8 @@ Jappix Mini UI (User Interface) can be manipulated from anywhere. Please, avoid 
 
 You can open and close the roster UI using the following functions:
 
-* **Open the roster UI**: showRosterMini()
-* **Close the roster UI**: hideRosterMini()
+* **Open the roster UI**: JappixMini.showRoster()
+* **Close the roster UI**: JappixMini.hideRoster()
 
 ### Resolve UI bugs
 
@@ -120,19 +120,19 @@ If the UI seems to be visually buggy or frozen, try to refresh it.
 
 Those functions should never be called since they are automatically triggered when needed. We just documented them in case you **really** need them for a particular purpose:
 
-* **Update the roster height**: adaptRosterMini() - Useful if the roster size seems to small or too big
-* **Update the chat overflow stack**: updateOverflowMini() - Useful when opened chat list seems to be too wide for the screen
+* **Update the roster height**: JappixMini.adaptRoster() - Useful if the roster size seems to small or too big
+* **Update the chat overflow stack**: JappixMini.updateOverflow() - Useful when opened chat list seems to be too wide for the screen
 
 ### Common UI
 
-* **Update notification counter**: notifyCountersMini() - Reprocess the total number of pending notifications (incoming messages for instance)
+* **Update notification counter**: JappixMini.notifyCounters() - Reprocess the total number of pending notifications (incoming messages for instance)
 
 ### Roster UI
 
-* **Update roster buddies counter**: updateRosterMini() - Reprocess the total number of connected buddies in your roster
-* **Close the prompt popup**: closePromptMini() - The prompt popup is the little popup you can see when you need to enter your nickname or a password
+* **Update roster buddies counter**: JappixMini.updateRoster() - Reprocess the total number of connected buddies in your roster
+* **Close the prompt popup**: JappixMini.closePrompt() - The prompt popup is the little popup you can see when you need to enter your nickname or a password
 
 ### Chat UI
 
-* **Scroll in a chat**: messageScrollMini(string **_hash_**, int **_position_**) - Useful to scroll to a position in the opened chat (chat must be visible)
-* **Clear chat notifications**: clearNotificationsMini(string **_hash_**) - Clear all the notifications for a given chat hash (MD5 of the XID)
+* **Scroll in a chat**: JappixMini.messageScroll(string **_hash_**, int **_position_**) - Useful to scroll to a position in the opened chat (chat must be visible)
+* **Clear chat notifications**: JappixMini.clearNotifications(string **_hash_**) - Clear all the notifications for a given chat hash (MD5 of the XID)
