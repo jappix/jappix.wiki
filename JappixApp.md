@@ -113,6 +113,11 @@ Write here the BOSH XMPP host. If you want to setup your own BOSH server, please
 
 Notice: if you want to use the Jappix.com service, write: _https://bind.jappix.com/_ (works only with Jappix.com XMPP accounts).
 
+### WebSocket host
+Write here the WebSocket XMPP host. e.g.: _ws://server.tld:5280/xmpp-websocket_.
+
+Notice: if you want to use the Jappix.com service, write: _wss://websocket.jappix.com/_ (works only with Jappix.com XMPP accounts).
+
 ### Use the built-in BOSH proxy
 Choose whether to use a built-in PHP BOSH proxy or not. Remember **it does not** replace a BOSH server. It was only made to allow the usage of cross-domain features of Jappix Mini using obsolete browsers. It is also a good way to use Jappix on standards ports (80 and 443), and to use a secured connection (HTTPS).
 
@@ -128,6 +133,15 @@ The folder containing the configuration files is: _./store/conf/_
 
 ### Dynamic protocol
 If you want Jappix to use either HTTP or HTTPS (depending on the protocol in use by the user) for any configuration address, replace _http://_ or _https://_ by _{PROTOCOL}://_. Please note that saving configuration through the manager will erase it. e.g.: _{PROTOCOL}://sub.server.tld/_
+
+### TURN host
+Write here the TURN host, which is used for clients to proxy WebRTC call stream when they are behind a restrictive NAT. Required in 10% of use cases to get Jingle feature to work. e.g.: _turn.server.tld_.
+
+### TURN host username
+Write here the TURN host username, which is required in case your TURN server is not anonymous and makes authentication mandatory. e.g.: User01.
+
+### TURN host password
+Write here the TURN host password, which is required in case your TURN server is not anonymous and makes authentication mandatory. e.g.: PasswordSecret0123.
 
 ### Main BOSH host
 
