@@ -114,7 +114,7 @@ Write here the BOSH XMPP host. If you want to setup your own BOSH server, please
 Notice: if you want to use the Jappix.com service, write: _https://bind.jappix.com/_ (works only with Jappix.com XMPP accounts).
 
 ### WebSocket host
-Write here the WebSocket XMPP host. e.g.: _ws://server.tld:5280/xmpp-websocket_.
+Write here the WebSocket XMPP host. e.g.: _ws://server.tld:5280/xmpp-websockets_.
 
 Notice: if you want to use the Jappix.com service, write: _wss://websocket.jappix.com/_ (works only with Jappix.com XMPP accounts).
 
