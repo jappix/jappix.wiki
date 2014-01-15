@@ -209,12 +209,27 @@ You can specify the BackLinks.com content links key.
 
 Open the _main.xml_ file and change the _<ads_content />_ element content with your content links key. e.g.: _49B2-3XJB-SYFN_
 
+### AdSense Client ID
+You can specify the AdSense client ID if you want to enable ads on Jappix Mini.
+
+Open the _main.xml_ file and change the _<gads_client />_ element content with your key. e.g.: _ca-pub-0745225883972414_
+
+### AdSense Slot
+You can specify the AdSense slot key if you want to enable ads on Jappix Mini.
+
+Open the _main.xml_ file and change the _<gads_slot />_ element content with your slot key. e.g.: _7019232609_
+
 ### Register API
 You can force registrations to be handled through Jappix built-in Register API, enabling you to lock in-band XMPP registrations and force users to register through your Jappix instance. This helps you fight spam users by adding a small CAPTCHA code that people registering have to fill.
 
 Open the _main.xml_ file and change the _<register_api />_ element content with _on_ or _off_.
 
-**Notice: the Register API will only be used for the XMPP host you defined in your hosts configuration. If it does not match, in-band way will be used. Lock the XMPP host to be sure users cannot register to any other server than yours from your Jappix node.**
+### Recover API
+You can allow users to recover their passwords through the provided Recover API. This depends on Metronome's mod_register_json, ensure you run Metronome and you enabled this module.
+
+Open the _main.xml_ file and change the _<recover_api />_ element content with _on_ or _off_.
+
+**Notice: the Recover API will only be used for the XMPP host you defined in your hosts configuration, if your node allows external connections, the users will be unable to recover their external account's password.**
 
 ### XMPP Daemon
 You can specify which XMPP daemon (XMPPd) you are using, so that the Register API (see above) knows what to do when an user asks to register a new account.
