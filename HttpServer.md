@@ -31,6 +31,20 @@ echo "dev-lang/php gd hash" >> /etc/portage/package.use
 emerge -avuDN dev-lang/php
 ```
 
+## Protect your folders!
+
+Since Jappix exposes its storage folders to the Web, you may want to prevent anyone from accessing their content.
+
+If you Apache server already accepts .htaccess rules, you're done (Jappix comes with .htaccess files in sensitive folders to lock access).
+
+If you are running NGINX, add the following configuration to your server rule:
+
+```
+location ~ /(app|i18n|log|test|tmp|tools)/ {
+    deny all;
+}
+```
+
 ## You're done!
 
 That's it, now you can restart your **Apache** server with this command:
