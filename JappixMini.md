@@ -14,12 +14,12 @@ To use it on your website, simply put this code on all your page _head_ elements
 <script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
 
 <script type="text/javascript">
-        jQuery.ajaxSetup({cache: true});
-        
-        jQuery.getScript('http://my.jappix.tld/php/get.php?l=en&t=javascripts&g=mini.xml', function() {
-                // Configure application & connect user
-                // Notice: exclude "user" and "password" if using anonymous login
-                JappixMini.launch({
+	jQuery.ajaxSetup({cache: true});
+	
+	jQuery.getScript('http://my.jappix.tld/php/get.php?l=en&t=javascripts&g=mini.xml', function() {
+		// Configure application & connect user
+		// Notice: exclude "user" and "password" if using anonymous login
+		JappixMini.launch({
 			connection: {
 				user: 'user',
 				password: 'password',
@@ -52,7 +52,7 @@ To use it on your website, simply put this code on all your page _head_ elements
 				}
 			}
 		});
-        });
+	});
 </script>
 ```
 
