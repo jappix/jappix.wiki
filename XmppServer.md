@@ -69,7 +69,7 @@ In order to clone the source, you need to have Git available on your server. If 
 
 Then, we'll clone Metronome source in the /opt Linux directory, which is best suited for custom-installed software:
 
-> cd /opt; git clone https://github.com/maranda/metronome.git
+> cd /opt; git clone https://github.com/maranda/metronome.git metronome
 
 
 #### Build source
@@ -78,7 +78,7 @@ Once we got a copy of Metronome code, we need to configure it and compile it.
 
 Execute the following command (here for Debian and Ubuntu systems):
 
-> ./configure --ostype=debian
+> cd ./metronome; ./configure --ostype=debian
 
 Then, let's compile the code (it should be fast, since only the core is written in C):
 
