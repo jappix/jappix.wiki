@@ -9,10 +9,10 @@ If you do want to use another XMPP server (actually you want to use your own), y
 ### Get Metronome
 
 * Homepage: http://www.lightwitch.org/metronome
-* Source: https://code.lightwitch.org/metronome/
+* Source: https://github.com/maranda/metronome
 * Repository on GitHub (additional, source): https://github.com/maranda/metronome
-* Clone: *hg clone https://code.lightwitch.org/metronome/*
-* Download: https://code.lightwitch.org/metronome/archive/tip.zip
+* Clone: *git clone https://github.com/maranda/metronome.git*
+* Download: https://github.com/maranda/metronome/archive/master.zip
 
 ### Install Metronome
 
@@ -63,13 +63,13 @@ Now you can install all required Metronome packages. Execute the following comma
 
 #### Clone source
 
-In order to clone the source, you need to have Mercurial available on your server. If not, execute:
+In order to clone the source, you need to have Git available on your server. If not, execute:
 
-> sudo apt-get install mercurial
+> sudo apt-get install git
 
 Then, we'll clone Metronome source in the /opt Linux directory, which is best suited for custom-installed software:
 
-> cd /opt; hg clone https://code.lightwitch.org/metronome/
+> cd /opt; git clone https://github.com/maranda/metronome.git
 
 
 #### Build source
@@ -142,7 +142,7 @@ If you don't add any DNS entry for a service like muc.example.tld, other externa
 
 In case you want to update your Metronome server, here are the instructions:
 
-> cd /opt/metronome; hg pull; hg update; make clean; make; sudo make install
+> cd /opt/metronome; git pull; make clean; make; sudo make install
 
 When this set of commands is completed, simply restart your server:
 
