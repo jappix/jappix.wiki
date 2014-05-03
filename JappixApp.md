@@ -69,9 +69,14 @@ Choose whether to allow file storage through HTTPS or not (for social channel an
 Choose whether to force HTTPS or not (will redirect HTTP to HTTPS). If enabled, Jappix Manager will still be accessible using HTTP if you need to disable it (in case of HTTPS issues).
 
 ### Compression
-Choose whether to compress files or not, using GZip. This also applies to JS and CSS files optimization. It is **strongly recommended** to enable it, because it will significantly reduce your bandwidth usage.
+Choose whether to compress files or not, using GZip. This also applies to JS and CSS files optimization. It is **strongly recommended** to enable it, because it will reduce your bandwidth usage (by more than a half).
 
 **Warning: it is known that powerless servers or overloaded servers cannot generate Jappix cache, due to our fabulous JS optimization script (PHP timeouts after 30 seconds). Remember that after the cache is generated, a static file is served really fastly. To fix it, disable the compression. You can also disable it manually by passing the _compression_ tag value from _on_ to _off_ in the main.xml file, located in _./store/conf/_.**
+
+### Caching
+Choose whether to cache files or not (client-side), using Last-Modified & Expires headers. It is **strongly recommended** to enable it, because it will significantly reduce your bandwidth usage.
+
+**Notice: users using Quercus Java-based PHP engine may need to disable caching. Otherwise, users accessing Jappix for the second time will get a CSS-less & JS-less page (white page with text only).**
 
 ### Statistics
 Choose whether to enable usage stats or not. Disabling it will make Jappix app load a little bit faster and reduce the number of server's hard disk drive access. These stats, when enabled, are available in Jappix Manager.
