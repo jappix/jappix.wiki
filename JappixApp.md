@@ -171,6 +171,8 @@ You can define a static host, which will serve static files via the Get.php API.
 
 Open the _hosts.xml_ file and change the _<static />_ element content with the desired server address. e.g.: _http://static.server.tld/_
 
+**Notice: if serving statics behind a proxie, you may have to rewrite URLs for the static system to work from Jappix Mini and some other components. If you have any issue serving statics from such setups, be aware this is a known problem and that you are responsible from fixing it from your frontend server rewrite rules.**
+
 ### Upload host
 You can define an upload host, which will be used to serve them to users. Remember that your main server will still handle uploaded files (because of cross-domain issues for upload process). File will just be shared on the upload domain you defined.
 
