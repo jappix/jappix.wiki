@@ -102,6 +102,8 @@ Download _node-xmpp-bosh_ from the [project page](https://github.com/dhruvbird/n
 
 Then, extract the package you just downloaded and open the _INSTALL.txt_ file. Read carefully the instructions to setup _node-xmpp-bosh_ on your server. It is recommended to compile your own _nodejs_, and then add manually the required plugins in the _nodejs_ folder.
 
+**Be sure to set the option pidgin_compatible to false (`pidgin_compatible: false`) for stability purposes.**
+
 <s>With lots of users connecting and disconnecting, node-xmpp-bosh may consume more and more CPU and RAM with the time. This can make your server crash after 2 weeks, even though the global current connection is the same during these 2 weeks (can be more time). You should add a _cronjob_ to restart node-xmpp-bosh every monday at 4:30am (or everyday).</s>
 
 **Note: those who are using a Debian or a Debian-based system (Ubuntu) may be interested in [the how-to we wrote for them](https://github.com/dhruvbird/node-xmpp-bosh/blob/master/DEBIAN_HOW_TO.md), which makes the installation even simpler!**

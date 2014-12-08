@@ -20,14 +20,13 @@ Welcome to the Jappix documentation!
 
 ## Get Involved
 * [[How you can help us|HelpJappix]]
-* [For the developers](http://developer.jappix.org)
 * [[For designers/graphic artist|GraphJappix]]
 * [[For the translators|TranJappix]]
 * [[For the debuggers|DebugJappix]]
 
 ## Other Information
 * [[Jappix Plugins|PluginsJappix]]
-* [Public Jappix nodes](http://jappix.net)
+* [Public Jappix nodes](https://network.jappix.org/)
 
 
 We hope this documentation helped you a lot!
