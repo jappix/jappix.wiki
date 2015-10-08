@@ -24,34 +24,6 @@ To create this user/group pair, run:
 
 > sudo adduser --no-create-home --disabled-login --gecos 'Metronome' metronome
 
-
-#### Dependencies
-
-Metronome requires Lua and a few Lua libs to work. This help is for Debian 7 and Ubuntu 12.04 or higher, if you're on another system, it's up to you to find the appropriate packages to install.
-
-
-**Add repository:**
-
-First of all, add the Prosody Debian repository to your APT list (Metronome uses the same packages as Prosody):
-
-> sudo nano /etc/apt/sources.list
-
-Then paste the following line
-
-> deb http://packages.prosody.im/debian VERSION main
-
-Where "VERSION" is your Debian or Ubuntu version. If you don't know what to enter, here's an example for Debian 7: VERSION is wheezy.
-
-Add the Prosody's GPG key
-
-> wget http://prosody.im/files/prosody-debian-packages.key -O- | sudo apt-key add -
-
-Update your APT database:
-
-> sudo apt-get update
-
-You are done, you can move to next part now ;)
-
 **Install packages:**
 
 Now you can install all required Metronome packages. Execute the following command:
