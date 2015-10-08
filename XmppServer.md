@@ -28,9 +28,7 @@ To create this user/group pair, run:
 
 Now you can install all required Metronome packages. Execute the following command:
 
-> sudo apt-get install lua5.1 liblua5.1-dev liblua5.1-filesystem0 libidn11-dev libssl-dev lua-zlib lua-expat lua-event lua-bitop lua-socket-prosody lua-sec-prosody
-
-*Note that we install lua-socket and lua-sec from Prosody's PP, since they offer great performance improvements, as well as lowered memory consumption under load.*
+> sudo apt-get install lua5.1 liblua5.1-dev liblua5.1-filesystem0 libidn11-dev libssl-dev lua-zlib lua-expat lua-event lua-bitop
 
 
 #### Clone source
