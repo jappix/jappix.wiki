@@ -116,7 +116,7 @@ Notice: if you want to use the Jappix.com service, write: _stun.jappix.com_.
 ### BOSH host
 Write here the BOSH XMPP host. If you want to setup your own BOSH server, please read [[the BOSH server|BoshServer]]. e.g.: _http://server.tld:5280/http-bind_.
 
-Notice: if you want to use the Jappix.com service, write: _https://bind.jappix.com/_ (works only with Jappix.com XMPP accounts).
+Notice: the Jappix.com BOSH service is available at: _https://bind.jappix.com/_, though you cannot use it from an external server (works only with Jappix.com XMPP accounts).
 
 ### WebSocket host
 Write here the WebSocket XMPP host. e.g.: _ws://server.tld:5280/xmpp-websockets_.
